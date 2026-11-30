@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-11-30",
+    "heading": "11月30日（月曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は晴れ",
+            "detail": "最高16℃／最低5℃、降水確率0%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は快晴",
+            "detail": "最高21℃／最低14℃、降水確率0%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/5（土））はくもり",
+            "detail": "最高15℃／最低6℃、降水確率6%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "大磯町議会議員の補欠選挙…",
+            "link": "https://news.yahoo.co.jp/articles/683c54140444516f159c68d46e89737103d26b2f",
+            "detail": "神奈川県大磯町議会（定数１４）の欠員１に伴う町議補選は２９日、投開票が行われ、無所属で新人の遊佐雪徳氏（４８）が…"
+          },
+          {
+            "title": "大磯町長選挙、現職の池田東一郎氏が再選決める…",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE80SjZIWFJ1NktYNXRndzhVOVJxQWtmaEJkcHdmb1d6MGQwVzdZZlFOZXJyQ1VidzJSZV9IRFp0RE5kSERQdHlpeFRhSmViLXF4UXkxUzdUSFh0Zk96LUItSEFQeEdXX24ySVNGZFVBbUVsY211eXRYRmZramVydw?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "大磯町長選で現職の池田東一郎氏が再選…",
+            "link": "https://www.asahi.com/articles/ASVCY4HVKVCYULOB006M.html",
+            "detail": "投票率は45・86%（前回47・76%）だ…"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "空自の輸送機に長射程弾 導入へ",
+            "link": "https://news.yahoo.co.jp/pickup/6604493?source=rss",
+            "detail": "積載量の大きい輸送機からミサイルを大量発射できる態勢を整えてミサイル発射拠点などを攻。"
+          },
+          {
+            "title": "文科相 同名パーティー25年に8回",
+            "link": "https://news.yahoo.co.jp/pickup/6604519?source=rss",
+            "detail": "関芳弘文部科学相が2024年に政治資金パーティーと説明せず官僚を呼ぶなどした問題で…"
+          },
+          {
+            "title": "文科相「辞任すべきだ」63% 毎日",
+            "link": "https://news.yahoo.co.jp/pickup/6604483?source=rss",
+            "detail": "毎日新聞は28、29の両日、全国世論調査を実施した。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "ICC分担金前倒し拠出 欧州で拡大",
+            "link": "https://news.yahoo.co.jp/pickup/6604506?source=rss",
+            "detail": "【ブリュッセル＝上杉洋司、ロンドン＝横堀裕也】米国の制裁対象となった国際刑事裁判所（ＩＣＣ）の資金繰りを支援するため…"
+          },
+          {
+            "title": "「米頼み」の安全保障 各国で変化",
+            "link": "https://news.yahoo.co.jp/pickup/6604455?source=rss",
+            "detail": "ウクライナがロシアに対し国産兵器による反撃を強めています。"
+          },
+          {
+            "title": "米大統領 スペイン政権敗北を歓迎",
+            "link": "https://news.yahoo.co.jp/pickup/6604511?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "アスタリフトから…",
+            "link": "https://www.ozmall.co.jp/cosme/skincare/47757/",
+            "detail": "2種類のリポソームが肌の隅々まで成分を届け、なめらかに整え、潤いに満ちた透明感を与えてくれる。"
+          },
+          {
+            "title": "「もの忘れ外来で睡眠を聞く」内田直樹",
+            "link": "https://www.jmedj.co.jp/blogs/product/product_29581",
+            "detail": "ところが、いびきや寝言について具体的に聞くと、同席の家族から情報が得られる。"
+          },
+          {
+            "title": "ヒアルロン酸に再注目? 即効美容の時代…",
+            "link": "https://www.oricon.co.jp/news/2495068/",
+            "detail": "�@�u���Z�Łv�u�R�X�p�悭�v�u���������ʂ��v�\\�\\�BSNS��AI���J���΁g�ŒZ�̐����…"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-11-29",
     "heading": "11月29日（日曜日）",
     "sections": [
@@ -6445,117 +6556,6 @@
             "title": "特集は「今知りたい 低栄養のこと」",
             "link": "https://medical.nikkeibp.co.jp/leaf/all/di/column/premium/202610/594755.html",
             "detail": "月刊誌「日経ドラッグインフォメーションプレミアム版」（日経DIプレミアム版）10月号が発売となりました。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-01",
-    "heading": "10月1日（木曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は霧雨",
-            "detail": "最高27℃／最低19℃、降水確率43%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は晴れ時々くもり",
-            "detail": "最高24℃／最低20℃、降水確率82%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/3（土））は晴れ時々くもり",
-            "detail": "最高23℃／最低18℃、降水確率18%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "横浜市長選挙、連合が初の「自主投票」…",
-            "link": "https://www.kanaloco.jp/news/government/electiondata/article-1308337.html",
-            "detail": "自主投票とした横浜地域連合の上申を受けて同日の執行委員会で確認。"
-          },
-          {
-            "title": "土砂に巻き込まれ安否不明だった最愛の妻…",
-            "link": "https://www.yomiuri.co.jp/national/20260928-GYT1T00045/",
-            "detail": "２７日には神奈川県三浦市で新たに１人の遺体が見つかり、千葉、神奈川両県での死者は１３人となった。"
-          },
-          {
-            "title": "の全33市町村、事業所の災害の想定を“まちご…",
-            "link": "https://prtimes.jp/main/html/rd/p/000000006.000181585.html",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "農相 地元自治体の予算カット発言",
-            "link": "https://news.yahoo.co.jp/pickup/6597135?source=rss",
-            "detail": "9月の内閣改造で、農林水産大臣に起用された簗（やな）和生氏（47）が、今年5月に開かれた非公開の会合で…"
-          },
-          {
-            "title": "台風が関東接近へ 千葉は大雨恐れ",
-            "link": "https://news.yahoo.co.jp/pickup/6597124?source=rss",
-            "detail": "伊豆諸島に最も接近している台風26号は、1日昼ごろに関東に接近する見込みです。"
-          },
-          {
-            "title": "麻生氏 土地3カ所の資産報告せず",
-            "link": "https://news.yahoo.co.jp/pickup/6597105?source=rss",
-            "detail": "自民党副総裁の麻生太郎衆院議員（86）が、国会に提出している「資産等報告書」に含まれない不動産を所有していることが「 週刊文春…"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "テルアビブ便 副操縦士が機長刺す",
-            "link": "https://news.yahoo.co.jp/pickup/6597126?source=rss",
-            "detail": "０日、アラブ首長国連邦（ＵＡＥ）のドバイからイスラエ。"
-          },
-          {
-            "title": "米軍 IS巡るイラクでの任務を終了",
-            "link": "https://news.yahoo.co.jp/pickup/6597112?source=rss",
-            "detail": "アメリカの国防総省は30日、過激派組織「イスラム国」の掃討作戦として201。"
-          },
-          {
-            "title": "ウ侵攻 通信インフラの防御策焦点",
-            "link": "https://news.yahoo.co.jp/pickup/6597051?source=rss",
-            "detail": "ウクライナでの戦闘は日々、21世紀の戦争の実態を映し出しています。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "昼寝か短時間の運動か？…",
-            "link": "https://www.cnn.co.jp/fringe/35253040.html",
-            "detail": "睡眠を取らずにいると、集中したり新しい情報を学んだりすることが難しくなる。"
-          },
-          {
-            "title": "乳幼児スキンケア動画",
-            "link": "https://www.erca.go.jp/yobou/event/r02remote03/index.html?fbclid=IwAR2JtarbJ9-Vr1TRHWhqDo2nWTex_V0l3Tb9x8pt6nqruuz8ZQcJSUlxYncpage%2525252F16%2525252Fpage%2525252F2%2525252Fpage%2525252F2%2525252Fpage%2525252F2%2525252Fpage%2525252F3%2525252Fpage%2525252F5%2525252Fpage%2525252F2%2525252Fpage%2525252F3%2525252Fpage%2525252F8%2525252Fpage%2525252F2%2525252Fpage%2525252F27%2525252Fpage%2525252F2%2525252Fpage%2525252F8%2525252Fpage%2525252F8%2525252Fpage%2525252F2%2525252F",
-            "detail": "大気環境・ぜん息などの情報を発信し、患者やその家族の方のサポートを致します。"
-          },
-          {
-            "title": "防災×栄養 ～栄養を考えた備蓄をしましょう～",
-            "link": "https://www.y-koseiren.jp/special/food_nutrition/6471",
-            "detail": "みなさんは、いざという時のために備えをしていますか？"
           }
         ]
       }
