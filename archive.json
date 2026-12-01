@@ -1,5 +1,106 @@
 [
   {
+    "id": "2026-12-01",
+    "heading": "12月1日（火曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "天気の話題を取得できませんでした",
+            "detail": "",
+            "link": ""
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "民ホール、単独で再整備へ 知事方針…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBSWF9CZ3JCRTAtNGZmTjBRYnlrM2ZuZ3FjZVRDWHBoNzRqVVBDMWdvRnl5d05sZWF0cEE5Y2ZIZEE3cHJnSUV5bGFxM2hqS1VCU253NU12WVVIeWhvNXVnaVYyN3dmTjVzV1Vwdg?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "全国でブラックバスの駆除が進む一方…",
+            "link": "https://news.yahoo.co.jp/expert/articles/c52fe59eaa5d690b396d4bc58bba3301b2510656",
+            "detail": "神奈川県の宮ヶ瀬湖で釣り場の開放が検討されていることを記事にしたところ、読者から興味深いコメントが寄せられました。"
+          },
+          {
+            "title": "の10月の有効求人倍率、0.84倍に上昇…",
+            "link": "https://www.nikkei.com/article/DGXZQOCC015020R01C26A2000000/",
+            "detail": "雇用情勢判断は「持ち直しの動きに足踏みがみられる」と15カ月連続で据え置いた。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "衆院の定数31減法案 衆院を通過",
+            "link": "https://news.yahoo.co.jp/pickup/6604676?source=rss",
+            "detail": "国民民主を除く野党各党は反対した。"
+          },
+          {
+            "title": "第3子に1千万円案 萩生田氏が苦言",
+            "link": "https://news.yahoo.co.jp/pickup/6604601?source=rss",
+            "detail": "自民党の萩生田光一幹事長代行は30日の記者会見で、少子化対策として党人口戦略本部が取りまとめた政府への提言に苦言を呈した。"
+          },
+          {
+            "title": "内規違反パーティか 木原稔氏否定",
+            "link": "https://news.yahoo.co.jp/pickup/6604674?source=rss",
+            "detail": "木原稔官房長官が、議員会館内で政治資金パーティを開いていたことが「週刊文春」の取材で分かった。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "核禁条約 初の再検討会議が開幕",
+            "link": "https://news.yahoo.co.jp/pickup/6604635?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "投稿物議の大阪総領事 中国に帰国",
+            "link": "https://news.yahoo.co.jp/pickup/6604563?source=rss",
+            "detail": "高市総理の台湾有事をめぐる答弁に対し、SNSに「首を斬ってやる」などと投稿した中国の薛剣（せつけん）駐大阪総領事が、離任したことが分かりました。"
+          },
+          {
+            "title": "米で死刑差し止め 配信を一時計画",
+            "link": "https://news.yahoo.co.jp/pickup/6604664?source=rss",
+            "detail": "３０日、２００９年にテキサス州フォートフッドの米軍基地で銃を乱射し。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "あなたの睡眠の妨げは？…",
+            "link": "https://www.asahi.com/articles/ASVD12CSTVD1UTFL01VM.html",
+            "detail": "30代女性の3割が「育児」で睡眠が妨げられているとした一方、30代男性では1割だった。"
+          },
+          {
+            "title": "令和８年度地域栄養士等講習会「栄養管理報告書…",
+            "link": "https://www.city.adachi.tokyo.jp/chuo-h/kenko/20261223.html",
+            "detail": "栄養管理報告書の適切や活用や給食栄養管理の基礎について学ぶ講演会です。"
+          },
+          {
+            "title": "オルビス、高価格帯のスキンケアブランド…",
+            "link": "https://www.nikkei.com/article/DGXZQOUC0140I0R01C26A2000000/",
+            "detail": "来年2月20日に直営店や公式オンライン。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-11-30",
     "heading": "11月30日（月曜日）",
     "sections": [
@@ -6445,117 +6546,6 @@
             "title": "愛知川図書館「「睡眠」と「健康」…",
             "link": "https://www.town.aisho.shiga.jp/toshokan/gyoji/15466.html",
             "detail": "講座のあとには血管年齢測定 も受け ることができます。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-02",
-    "heading": "10月2日（金曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は霧雨",
-            "detail": "最高23℃／最低19℃、降水確率98%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は晴れ時々くもり",
-            "detail": "最高23℃／最低17℃、降水確率22%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/4（日））はくもり",
-            "detail": "最高22℃／最低16℃、降水確率18%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "横浜市長選挙、連合が初の「自主投票」…",
-            "link": "https://www.kanaloco.jp/news/government/electiondata/article-1308337.html",
-            "detail": "自主投票とした横浜地域連合の上申を受けて同日の執行委員会で確認。"
-          },
-          {
-            "title": "令和８年度安全・安心まちづくり旬間出陣式を開…",
-            "link": "https://prtimes.jp/main/html/rd/p/000001755.000108051.html",
-            "detail": ""
-          },
-          {
-            "title": "千葉北東部が震源、Ｍ５・１…",
-            "link": "https://news.yahoo.co.jp/articles/e89cd50e677817ddad08d4ffd05bdb43b90633df",
-            "detail": "震源の深さは約５０キロ、地震の規模はマグニチュード（Ｍ）５・１と推定。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "台風27号 4日～小笠原近海北上か",
-            "link": "https://news.yahoo.co.jp/pickup/6597225?source=rss",
-            "detail": "小笠原諸島では次第に波が高くなり、4日(日)から6日(火)は大しけとなる所があるでしょう。"
-          },
-          {
-            "title": "食料品の消費減税法案 概要判明",
-            "link": "https://news.yahoo.co.jp/pickup/6597165?source=rss",
-            "detail": "来年4月から2年間、税率を1%に引き下げるほか、所得に連動した給付をおこなうため、政府内に制度を担当す。"
-          },
-          {
-            "title": "政府 ロシアへの追加制裁を検討",
-            "link": "https://news.yahoo.co.jp/pickup/6597229?source=rss",
-            "detail": "欧州諸国が対露制裁を強めるなか、日本も足並みをそろえる。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "トランプ氏 習氏へ日中対話促す",
-            "link": "https://news.yahoo.co.jp/pickup/6597227?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "テルアビブ便 乗客らが襲撃者制圧",
-            "link": "https://news.yahoo.co.jp/pickup/6597138?source=rss",
-            "detail": "イスラエルのネタニヤフ首相は、フライドバイ機の副操縦士が機長を刺した後、機体を墜落させようとしたが、乗客が制止したと明らかにした。"
-          },
-          {
-            "title": "G20貿易相 過剰生産巡り意見対立",
-            "link": "https://news.yahoo.co.jp/pickup/6597234?source=rss",
-            "detail": "議長を務めた米通商代表部（USTR）のグリア代表は記者会見で、主要テ。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "ノーベル賞の有力候補、柳沢正史氏…",
-            "link": "https://www.nikkei.com/article/DGXZQOSG247L80U6A920C2000000/",
-            "detail": "成果は新しい仕組みの睡眠薬や過眠症の一種「ナルコレプシー」の原因に対応した世界初の治療薬につながった。"
-          },
-          {
-            "title": "うるおい、めぐる…",
-            "link": "https://prtimes.jp/main/html/rd/p/000000727.000007954.html",
-            "detail": ""
-          },
-          {
-            "title": "特集は「今知りたい 低栄養のこと」",
-            "link": "https://medical.nikkeibp.co.jp/leaf/all/di/column/premium/202610/594755.html",
-            "detail": "月刊誌「日経ドラッグインフォメーションプレミアム版」（日経DIプレミアム版）10月号が発売となりました。"
           }
         ]
       }
