@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-03",
+    "heading": "12月3日（木曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は晴れ時々くもり",
+            "detail": "最高19℃／最低11℃、降水確率6%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は快晴",
+            "detail": "最高17℃／最低11℃、降水確率0%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/5（土））は晴れ",
+            "detail": "最高15℃／最低7℃、降水確率0%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "風水害想定した訓練推進へ…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kZGlvcVpkdWNKNFAyUXhubDVlWDlVZEJxWk1oV3F0ck5qX3lsZnczYUZ5ekVyRklfSmpWRW9ldnJ4dDI1amVKd3NJRUxDaDE1c3pCM1dsUXF4X0EtQ2hGNFRHOThOU0ZfX3ozaQ?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "の障害福祉事業所、管理責任者の９割が兼務…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5QNzg2VW1BdlI1RkFjREg2dFB4SFE5QzNGNXYzNEM2d1ZsYVZ6MUFnN1J5VnJYX05yeDE0NEx4QWJoVElRWFc2QkhHUE0tdm5VNUd5Vk9TUkpVRjNKWUtBeWFvRnhsY0FpZ3FXXw?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "黒岩知事の面会相手、県庁内の局別に分析…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBMYU5jdlFZcTBWVTBTTzNsX1oydGVPNDNPR3ltOGRlWDU1TXUzYVNCUFlCLUN6WEZBYUE5NWRaZExmZmJKVjU1T29YY3NNQm1MS292eWtwT0JBQ0gtRTAtUV9HQjN3MHZZNU9hWQ?oc=5",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "支援金は年27万円超も 財務相示唆",
+            "link": "https://news.yahoo.co.jp/pickup/6604831?source=rss",
+            "detail": "参院特別委員会は2日、消費税減税関連法案の審議を再開した。"
+          },
+          {
+            "title": "高市氏 21年の関氏パーティー参加",
+            "link": "https://news.yahoo.co.jp/pickup/6604848?source=rss",
+            "detail": "高市早苗首相（65）が、関芳弘文科相（61）が主催した政治資金パーティに「講師役」として参加していたことが、「 週刊文春 」の取材で分かった。"
+          },
+          {
+            "title": "高市氏 Xに写真「了承得ず」掲載",
+            "link": "https://news.yahoo.co.jp/pickup/6604783?source=rss",
+            "detail": "高市総理大臣がXで「いい肉の日」の投稿に掲載した写真について、権利者に了承を得ていなかったとして、「お詫びを伝えた」と説明しました。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "訪中の金氏 身体情報漏えい警戒か",
+            "link": "https://news.yahoo.co.jp/pickup/6604826?source=rss",
+            "detail": "【北京時事】北朝鮮の金正恩朝鮮労働党総書記は1日からの国賓訪中で、北京市内の自国大使館に宿泊したもようだ。"
+          },
+          {
+            "title": "アフリカ初の「少女像」除幕中止",
+            "link": "https://news.yahoo.co.jp/pickup/6604808?source=rss",
+            "detail": "設置を主導していた地元市民団体関係者は取材に「開催できなくなった」と話し。"
+          },
+          {
+            "title": "フアンCEO 米議会で疑惑を否定",
+            "link": "https://news.yahoo.co.jp/pickup/6604749?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "精神保健講演会「睡眠とこころの健康」",
+            "link": "https://www.city.adachi.tokyo.jp/senju-h/20260122seisin.html",
+            "detail": ""
+          },
+          {
+            "title": "ビタミンCケアを始めるなら「オバジC25セラ…",
+            "link": "https://www.mensnonno.jp/beauty/skincare/820797/",
+            "detail": "「化粧水だけでは物足りない」「肌印象を引き上げたい」と冬に向けて考え始めたメンズ必見！"
+          },
+          {
+            "title": "「ケラスターゼ」が最高峰シリーズからヘア用美…",
+            "link": "https://www.fashionsnap.com/article/2026-12-02/kerastase-chronologiste/",
+            "detail": "未来へ先回りし、自分史上最高の美髪を叶える。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-01",
     "heading": "12月1日（火曜日）",
     "sections": [
@@ -6435,117 +6546,6 @@
             "title": "『髪カリスマたち～日本が誇る美容師のワザ～』",
             "link": "https://www.bsfuji.tv/kamicharisma5/pub/261.html",
             "detail": "選び抜かれたトップスタイリストたちが追い求めるスタイルをひもといていく。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-03",
-    "heading": "10月3日（土曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は晴れ時々くもり",
-            "detail": "最高23℃／最低18℃、降水確率4%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日はくもり",
-            "detail": "最高23℃／最低16℃、降水確率31%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/5（月））は晴れ時々くもり",
-            "detail": "最高22℃／最低18℃、降水確率28%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "復興再生土の活用「現時点で未定」…",
-            "link": "https://www.kanaloco.jp/news/government/article-1309354.html",
-            "detail": "「国が責任を持って対応すべき話」…"
-          },
-          {
-            "title": "内の有効求人０・８３倍 ８月…",
-            "link": "https://www.kanaloco.jp/news/economy/article-1309325.html",
-            "detail": "有効求人倍率は、県内のハローワークに登録する求職…"
-          },
-          {
-            "title": "（）川崎市高津区二子で不審な行動 ９月３０日",
-            "link": "https://topics.smt.docomo.ne.jp/article/fushinsha_joho/region/fushinsha_joho-1478673357381550330?fm=latestnews",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "副首都となる要件 4道府県満たす",
-            "link": "https://news.yahoo.co.jp/pickup/6597340?source=rss",
-            "detail": "北海道、愛知県、大阪府、福岡県、4つの道府県が指定される可能性があります。"
-          },
-          {
-            "title": "予算削減発言 簗農相は辞任否定",
-            "link": "https://news.yahoo.co.jp/pickup/6597346?source=rss",
-            "detail": "衆院栃木3区を地盤とする簗和生（やなかずお）農相（比例代表北関東ブロック、6期）が就任前の5月、地元での自民党関係者らとの懇親会で…"
-          },
-          {
-            "title": "紀州ドンファンの遺言有効 最高裁",
-            "link": "https://news.yahoo.co.jp/pickup/6597303?source=rss",
-            "detail": "ドン・ファン」と呼ばれ、2018年に死亡した和歌山県田辺市の資産家、野崎幸助さん（。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "露の新型ドローン イラン製を改良",
-            "link": "https://news.yahoo.co.jp/pickup/6597343?source=rss",
-            "detail": "イランが開発した「シャヘド」をモデルに、プロペラ推進式からジェット推進式に発展。"
-          },
-          {
-            "title": "G7 石油備蓄1億バレル協調放出へ",
-            "link": "https://news.yahoo.co.jp/pickup/6597336?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "露大統領「日本の軍備増強懸念」",
-            "link": "https://news.yahoo.co.jp/pickup/6597272?source=rss",
-            "detail": "ロシアのプーチン大統領は1日、モスクワで開かれた国際有識者会議「バルダイ・クラブ討論会」で…"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "Yunthの生美容液3種類に…",
-            "link": "https://www.pokemon.co.jp/goods/2026/10/261002_da01.html",
-            "detail": "お気に入りのポケモンを選んだり、肌悩みやなりたい肌に合わせて選んだり、自分にぴったりの美容液を選ぶ楽しさをお届け！"
-          },
-          {
-            "title": "ノーベル賞週間、注目は睡眠障害治療薬やペロブ…",
-            "link": "https://www.nikkei.com/prime/veritas/article/DGXZQOUB3082A0Q6A930C2000000",
-            "detail": "受賞分野によっては関連銘柄に波及効果があり、株式市場でも注目されている。"
-          },
-          {
-            "title": "愛知川図書館「「睡眠」と「健康」…",
-            "link": "https://www.town.aisho.shiga.jp/toshokan/gyoji/15466.html",
-            "detail": "講座のあとには血管年齢測定 も受け ることができます。"
           }
         ]
       }
