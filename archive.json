@@ -13,13 +13,13 @@
             "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
           },
           {
-            "title": "明日は晴れ時々くもり",
+            "title": "明日は霧雨",
             "detail": "最高16℃／最低7℃、降水確率0%。",
             "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
           },
           {
-            "title": "週末（12/6（日））は霧雨",
-            "detail": "最高13℃／最低10℃、降水確率82%。お出かけの話のきっかけに。",
+            "title": "週末（12/6（日））は雨",
+            "detail": "最高18℃／最低10℃、降水確率78%。お出かけの話のきっかけに。",
             "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
           }
         ]
@@ -29,19 +29,19 @@
         "tone": "kanagawa",
         "items": [
           {
-            "title": "県警 運転免許証の不正流用…",
-            "link": "https://news.tv-asahi.co.jp/news_society/articles/000552408.html",
-            "detail": "神奈川県の複数の警察署が回収した運転免許証の個人情報を捜査などに無断で使っていた問題で…"
+            "title": "横須賀市長が辞意 寄付金不記載「けじめ」",
+            "link": "https://news.yahoo.co.jp/articles/ec2d9d07226840e3f82af33ce912235454395ee7",
+            "detail": "体調不良に加え、自身の政治団体の政治資金収支報告書で判明した寄付金の記載漏れも理由とし「道義的。"
           },
           {
-            "title": "失効免許証の不正流用…",
-            "link": "https://www.tokyo-np.co.jp/article/532255",
-            "detail": "市民の失効した運転免許証を神奈川県警の警察署の警備公安部門が個人情報の収集目的で不正流用していた問題で、警察庁は3日、現時点で他に10...。"
+            "title": "横須賀・上地市長が辞職を表明…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12dGRWUWR5UUtrMlowMkwzd2JpRnc1RW9oa2tLU0ZPcDVzaU04dGxrUTQtT0pINGI4Nms5ZHVOVkU3dVd1S0xZVXBuS1dwZGY3Y1NtanE1YTQzWFppQ0t6cTRha005cGRxWGpqbQ?oc=5",
+            "detail": ""
           },
           {
-            "title": "個人情報を網羅的に横流ししていた県警…目的外…",
-            "link": "https://www.tokyo-np.co.jp/article/532526",
-            "detail": "市民の失効した運転免許証を神奈川県警の警察署の警備公安部門が個人情報の収集目的で不正流用していた問題で、警察庁は3日、現時点で他に10...。"
+            "title": "横須賀市の上地克明市長が辞職表明…本会議中に…",
+            "link": "https://www.yomiuri.co.jp/national/20261204-GYT1T00208/",
+            "detail": "上地市長は１１月２７日の市議会本会議で体調不良を訴えて途中退席し、市内の病院に入院した。"
           }
         ]
       },
@@ -50,19 +50,19 @@
         "tone": "domestic",
         "items": [
           {
-            "title": "在留資格「高度専門職」厳格化へ",
-            "link": "https://news.yahoo.co.jp/pickup/6604970?source=rss",
-            "detail": "現在最低年収要件がない学術分野は最大700万円、最低年収要件が3。"
+            "title": "国民民主党 浅野哲副代表を処分へ",
+            "link": "https://news.yahoo.co.jp/pickup/6605046?source=rss",
+            "detail": "主党の榛葉賀津也幹事長は4日の記者会見で、労働組合系の政治団体による衆院議員。"
           },
           {
-            "title": "失効免許の流用 10府県警でも確認",
-            "link": "https://news.yahoo.co.jp/pickup/6604883?source=rss",
-            "detail": "神奈川県警の警察署で、運転免許の更新手続きに来た人から回収した失効済み免許証（旧免許証）が警備公安部門の調査対象者の資料として流用されてい…"
+            "title": "パーティーに高市氏 文科相認める",
+            "link": "https://news.yahoo.co.jp/pickup/6605024?source=rss",
+            "detail": "関文部科学大臣は、4日、衆議院文部科学委員会の答弁で、2021年12月に開いた政治資金パーティーに、当時自民党政調会長を務めていた…"
           },
           {
-            "title": "消費減税巡り外食産業支援へ 政府",
-            "link": "https://news.yahoo.co.jp/pickup/6604962?source=rss",
-            "detail": "飲食店が所属する商店街などのイベント開催や割引券発行。"
+            "title": "中低所得者支援 最大10万円で調整",
+            "link": "https://news.yahoo.co.jp/pickup/6605020?source=rss",
+            "detail": ""
           }
         ]
       },
@@ -71,19 +71,19 @@
         "tone": "world",
         "items": [
           {
-            "title": "露軍へ偽装勧誘相次ぐ 東南アジア",
-            "link": "https://news.yahoo.co.jp/pickup/6604959?source=rss",
-            "detail": "カンボジアのフン・マネット首相は2日、関係省庁に被害者の救出。"
+            "title": "核禁条約の「政治宣言」草案判明",
+            "link": "https://news.yahoo.co.jp/pickup/6605021?source=rss",
+            "detail": "毎日新聞が入手した草案では、核兵器の完全な廃絶こそが、核兵器の使用に対する「唯一の。"
           },
           {
-            "title": "拘束記者「目的外の活動」露当局",
-            "link": "https://news.yahoo.co.jp/pickup/6604866?source=rss",
-            "detail": "ロシア外務省のザハロワ情報局長は2日の記者会見で、ロシア当局に拘束された北海道新聞の今井裕紀記者について「申請した目的に反する活動に従事し…"
+            "title": "タイで娘殺され19年 時効撤廃訴え",
+            "link": "https://news.yahoo.co.jp/pickup/6605050?source=rss",
+            "detail": "タイ北部スコータイで2007年11月、大阪市出身の川下智子さん（当時27歳）が殺害された事件で、智子さんの遺族は4日…"
           },
           {
-            "title": "インドネシアにレアアース新鉱床",
-            "link": "https://news.yahoo.co.jp/pickup/6604941?source=rss",
-            "detail": "統領は３日、同国で２０００億ドルを超える価値​のあるレアア。"
+            "title": "米 ロシア政府系テレビ記者を拘束",
+            "link": "https://news.yahoo.co.jp/pickup/6604991?source=rss",
+            "detail": ""
           }
         ]
       },
@@ -92,19 +92,19 @@
         "tone": "health",
         "items": [
           {
+            "title": "紛争のなかで栄養不良に苦しむ子どもたちに…",
+            "link": "https://donation.yahoo.co.jp/detail/1578055",
+            "detail": "認定NPO法人グッドネーバーズ・ジャパンの募金ページ | PayPayでも寄付できます。"
+          },
+          {
             "title": "化粧品・美容製品のサプライチェーン業界の展示…",
             "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9WS2VqWjNDOGx3enI3dnBWcHpaNHpmNVZzTjViZUQxd3Z2WGNUZURfYXk0NzIwMTRRLUdnZEdIbjFJcFUxcFJ5a0duLW5ZbF9HNmNORHNUVUc0QzFfQ1U0SEp3NC1BTzVhUkpmRkpR?oc=5",
             "detail": ""
           },
           {
-            "title": "10分で垢抜ける…",
-            "link": "https://www.tv-tokyo.co.jp/plus/lifestyle/entry/202612/20627.html",
-            "detail": "「テレ東プラス」は、＃1と＃2の…"
-          },
-          {
-            "title": "話題の3Dぷるツヤ美容液、キールズ「DS…",
-            "link": "https://www.mensnonno.jp/beauty/skincare/821546/",
-            "detail": "「化粧水だけでは物足りない」「肌印象を引き上げたい」と冬に向けて考え始めたメンズ必見！"
+            "title": "FUKUBISUI 15周年 POPUP…",
+            "link": "https://store.tsite.jp/daikanyama/event/beauty-health/58472-1937491203.html",
+            "detail": "古くからおばあちゃんの知恵として肌のお手入れに取り入れられてきた 和ハーブ（ヨモギ、クマザサ…"
           }
         ]
       }
