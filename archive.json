@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-05",
+    "heading": "12月5日（土曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日はくもり",
+            "detail": "最高16℃／最低7℃、降水確率4%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高22℃／最低11℃、降水確率88%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/7（月））は雨",
+            "detail": "最高13℃／最低11℃、降水確率95%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "「新聞コンクール」審査の表彰式…",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5OSEtEM2syMUMwdDQtV19NLXdfVHYzN1d1U0tLODNYN0ZMNVo2OUM1X29mUjB1MkdTYjZPQ19wZEh3MHptanQ5VmRQb00wNUswa1JJR3pXcEhKU29QQy1ERkNHNk5vSGc?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "横須賀・上地市長が辞職表明…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE12dGRWUWR5UUtrMlowMkwzd2JpRnc1RW9oa2tLU0ZPcDVzaU04dGxrUTQtT0pINGI4Nms5ZHVOVkU3dVd1S0xZVXBuS1dwZGY3Y1NtanE1YTQzWFppQ0t6cTRha005cGRxWGpqbQ?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "横須賀市長が辞意 寄付金不記載「けじめ」",
+            "link": "https://news.yahoo.co.jp/articles/ec2d9d07226840e3f82af33ce912235454395ee7",
+            "detail": "体調不良に加え、自身の政治団体の政治資金収支報告書で判明した寄付金の記載漏れも理由とし「道義的。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "簗氏 26年衆院選でも運動員買収か",
+            "link": "https://news.yahoo.co.jp/pickup/6605086?source=rss",
+            "detail": "国の道路予算カット発言などを受け農相を辞任した簗（やな）和生衆院議員を巡り、2026年2月の衆院選で簗氏の選挙を手伝った複数の事務員が…"
+          },
+          {
+            "title": "高市氏への個人献金 3年で3.5倍に",
+            "link": "https://news.yahoo.co.jp/pickup/6605091?source=rss",
+            "detail": "高市早苗首相の政治資金は収入面で個人献金の比重が高いのが特徴だ。"
+          },
+          {
+            "title": "若宮氏 落選中パーティー巡り釈明",
+            "link": "https://news.yahoo.co.jp/pickup/6605077?source=rss",
+            "detail": "憲政記念館を管理する衆院事務局に。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "米戦闘機 ホルムズ海峡付近で墜落",
+            "link": "https://news.yahoo.co.jp/pickup/6605099?source=rss",
+            "detail": "事情に詳しい情報筋2人がCNNに明らかにした。"
+          },
+          {
+            "title": "プーチン氏 米開催G20出席見送り",
+            "link": "https://news.yahoo.co.jp/pickup/6605104?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "尹氏に懲役23年 平壌へ無人機投入",
+            "link": "https://news.yahoo.co.jp/pickup/6605058?source=rss",
+            "detail": "【ソウル聯合ニュース】2024年12月の「非常戒厳」宣言の口実を作るため軍のドローン作戦司令部に北朝鮮・平壌への無人機投入作戦を指示したと…"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "高松伸枝教授が監修…",
+            "link": "https://news.google.com/rss/articles/CBMiREFVX3lxTE5ac3RKU3YzekNnTnQwYy16dGotS1VuanBxV0tZUmtacWR2cVFod01YZHlUNzVQcTV4T3h1WkltdS1zTVNQ?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "紛争のなかで栄養不良に苦しむ子どもたちに…",
+            "link": "https://donation.yahoo.co.jp/detail/1578055",
+            "detail": "認定NPO法人グッドネーバーズ・ジャパンの募金ページ | PayPayでも寄付できます。"
+          },
+          {
+            "title": "細マッチョ砂田将宏の筋トレ初披露…",
+            "link": "https://tver.jp/episodes/epzahuluzb",
+            "detail": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-04",
     "heading": "12月4日（金曜日）",
     "sections": [
@@ -6435,117 +6546,6 @@
             "title": "ノーベル賞の有力候補、柳沢正史氏…",
             "link": "https://www.nikkei.com/article/DGXZQOSG247L80U6A920C2000000/",
             "detail": "成果は新しい仕組みの睡眠薬や過眠症の一種「ナルコレプシー」の原因に対応した世界初の治療薬につながった。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-05",
-    "heading": "10月5日（月曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日はくもり",
-            "detail": "最高23℃／最低18℃、降水確率51%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は晴れ時々くもり",
-            "detail": "最高27℃／最低21℃、降水確率6%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/10（土））はくもり",
-            "detail": "最高24℃／最低15℃、降水確率2%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "の「危ない交差点」を発表 ２５年事故データ…",
-            "link": "https://www.kanaloco.jp/news/social/article-1309261.html",
-            "detail": "川崎市川崎区の「日進町交差点」が１０件で続き、同区の「元木交差点」、同市多摩区の「多摩警察署前交差点」…"
-          },
-          {
-            "title": "駐車場で車が10歳と2歳を含む親子3人に衝突…",
-            "link": "https://news.tv-asahi.co.jp/news_society/articles/000537881.html",
-            "detail": "いずれもけがをしていて、父親が重傷です。"
-          },
-          {
-            "title": "内外から１０５大学集まる…",
-            "link": "https://news.yahoo.co.jp/articles/9d86df54d4ed45bf9feae68d8b35732068d117ad",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "AI自動運航船 自衛隊に導入へ",
-            "link": "https://news.yahoo.co.jp/pickup/6597567?source=rss",
-            "detail": "年内に改定する安全保障３文書に導入方針を明記し、来年度に調査研究に着手する。"
-          },
-          {
-            "title": "個人情報提供 事前報告を義務化へ",
-            "link": "https://news.yahoo.co.jp/pickup/6597566?source=rss",
-            "detail": "大量のデータを保有する事業者を対象とし、病院や銀行。"
-          },
-          {
-            "title": "DV被害者らの情報漏洩 5年で68件",
-            "link": "https://news.yahoo.co.jp/pickup/6597568?source=rss",
-            "detail": "付による情報漏えいが過去5年間で計68件発生していることが、総務省への取材で。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "ブラジル大統領選 決選投票の公算",
-            "link": "https://news.yahoo.co.jp/pickup/6597553?source=rss",
-            "detail": "【サンパウロ時事】ブラジルで4日、左派のルラ大統領（80）の任期満了に伴う大統領選の投票が行われた。"
-          },
-          {
-            "title": "AI政策司令塔SIフォース 米が創設",
-            "link": "https://news.yahoo.co.jp/pickup/6597563?source=rss",
-            "detail": "自身が名称変更を推進する「スーパーインテリジェンス」（超知能、SI）に。"
-          },
-          {
-            "title": "独 ウに2400億円相当を追加支援へ",
-            "link": "https://news.yahoo.co.jp/pickup/6597536?source=rss",
-            "detail": "【ベルリン時事】ドイツのメルツ首相は4日、ウクライナの首都キーウを訪問した。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "「シスレー」からアイコン美容液と人気のスキン…",
-            "link": "https://www.wwdjapan.com/articles/2513521",
-            "detail": "ト コフレ”（限定、2万3100円）を発売した。"
-          },
-          {
-            "title": "ノーベル賞の有力候補、柳沢正史氏…",
-            "link": "https://www.nikkei.com/article/DGXZQOSG247L80U6A920C2000000/",
-            "detail": "成果は新しい仕組みの睡眠薬や過眠症の一種「ナルコレプシー」の原因に対応した世界初の治療薬につながった。"
-          },
-          {
-            "title": "［スキャナー］「眠気」による経済損失は推計１…",
-            "link": "https://www.yomiuri.co.jp/medical/20261004-GYT1T00246/",
-            "detail": ""
           }
         ]
       }
