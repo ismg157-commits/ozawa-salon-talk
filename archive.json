@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-06",
+    "heading": "12月6日（日曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高20℃／最低10℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高13℃／最低11℃、降水確率81%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/12（土））は霧雨",
+            "detail": "最高11℃／最低8℃、降水確率45%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "「気球から人が落ちた」・清川村宮ケ瀬で男性落…",
+            "link": "https://news.yahoo.co.jp/articles/de89ce8ccfe8110eb47b139a5a8e3ff7df5200c9",
+            "detail": "気球の運航スタッフの男性１人が病院に搬送されたが、死亡が確認された。"
+          },
+          {
+            "title": "免許証流用 新たに10府県警で…",
+            "link": "https://news.web.nhk/newsweb/na/nd-20261203de85432",
+            "detail": "【NHK】神奈川県内の警察署が運転免許更新の業務で回収した古い免許証の個人情報を無断で捜査などに流用していた問題を受けて…"
+          },
+          {
+            "title": "県警 運転免許証の不正流用…",
+            "link": "https://news.tv-asahi.co.jp/news_society/articles/000552408.html",
+            "detail": "神奈川県の複数の警察署が回収した運転免許証の個人情報を捜査などに無断で使っていた問題で…"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "裏金議員 パーティー再開が相次ぐ",
+            "link": "https://news.yahoo.co.jp/pickup/6605175?source=rss",
+            "detail": "東京地検特捜部の捜査が終結した2。"
+          },
+          {
+            "title": "安保関連費 12分野に拡充へ調整",
+            "link": "https://news.yahoo.co.jp/pickup/6605188?source=rss",
+            "detail": "複数の政府関係者が5日、明らかにした。"
+          },
+          {
+            "title": "美容医療巡り財務省提言 医師疑問",
+            "link": "https://news.yahoo.co.jp/pickup/6605116?source=rss",
+            "detail": "この選択は「直美（ちょくび）」と呼ばれ、ここ10年でその数は10倍以上に増加したといい。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "米機墜落は別米機の誤射 イラン軍",
+            "link": "https://news.yahoo.co.jp/pickup/6605149?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "米国防長官 日本の防衛費増額期待",
+            "link": "https://news.yahoo.co.jp/pickup/6605202?source=rss",
+            "detail": "それは防衛にさらに多く支出すること。"
+          },
+          {
+            "title": "元少佐の銃殺刑を執行 アメリカ軍",
+            "link": "https://news.yahoo.co.jp/pickup/6605196?source=rss",
+            "detail": "米軍による死刑執行は1961年以来で、所。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "65歳と72歳の現役美容部員…",
+            "link": "https://www.wwdjapan.com/articles/2568866",
+            "detail": "何歳からでもきれいになれる メイクとスキンケアの超基本」を発売する。"
+          },
+          {
+            "title": "人生と美容を考える",
+            "link": "https://i-voce.jp/feed/5292794/",
+            "detail": "美容界を代表するアイコン、田中みな実さんが40歳を記念してVOCE表紙を飾っていただきました！"
+          },
+          {
+            "title": "韓国通たちが選ぶ【2026下半期韓国ベスコス…",
+            "link": "https://www.biteki.com/3098874/",
+            "detail": "K-Beautyも2026年、たくさんの盛り上がりを見せました♡『美的』フィルターを通して推せるアイテムだけをご紹介♡【スキンケア部門】で…"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-05",
     "heading": "12月5日（土曜日）",
     "sections": [
@@ -6435,117 +6546,6 @@
             "title": "準備、用意、睡眠：日本で睡眠不足者たちが誰が…",
             "link": "https://www.arabnews.jp/features/%E6%BA%96%E5%82%99%E7%94%A8%E6%84%8F%E7%9D%A1%E7%9C%A0%E6%97%A5%E6%9C%AC%E3%81%A7%E7%9D%A1%E7%9C%A0%E4%B8%8D%E8%B6%B3%E8%80%85%E3%81%9F%E3%81%A1%E3%81%8C%E8%AA%B0%E3%81%8C%E6%9C%80%E3%82%82%E8%89%AF%E3%81%8F%E5%AF%9D%E3%82%8B%E3%81%8B%E3%82%92%E7%AB%B6%E3%81%86-3000621",
             "detail": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-06",
-    "heading": "10月6日（火曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日はくもり",
-            "detail": "最高26℃／最低20℃、降水確率31%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は晴れ時々くもり",
-            "detail": "最高25℃／最低18℃、降水確率37%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/10（土））はくもり",
-            "detail": "最高23℃／最低15℃、降水確率0%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "国交省のＴＥＣ─ＦＯＲＣＥ…",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5zaWR3NDVfdGRxaG1JZVY5aWh4a3N1QjRpZ0RMczdDa3VFLWdteDd1QWItM21kVnNMRUZHSmFEQ3pqN0h6UTB5X1FCeXBxNzZLaDhacGo5Wm1Vc1RsbXBrMlhoU3RLNEUtNGlsTg?oc=5",
-            "detail": ""
-          },
-          {
-            "title": "駐車場へバックが……",
-            "link": "https://news.yahoo.co.jp/articles/f360e340eb2d612862810c43b0b450464f37bc11",
-            "detail": "神奈川県警によりますと、事故があったのは大和市渋谷の駐車場で、4日午後6時半頃、バックして入ろ。"
-          },
-          {
-            "title": "横浜・崎陽軒が期間限定でコラボシウマイ…",
-            "link": "https://www.asahi.com/articles/ASVB511GMVB5ULOB015M.html",
-            "detail": "パッケージで訴える詐欺被害防止の合言葉は「シ・ウ・マ・イの約束」――。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "予算カット発言 農相が撤回し謝罪",
-            "link": "https://news.yahoo.co.jp/pickup/6597627?source=rss",
-            "detail": "簗農林水産大臣が「自民党を支持しなかった自治体の予算をカットした」と発言した問題で発言について撤回し、謝罪しました。"
-          },
-          {
-            "title": "関東など暑さ戻る 気温変化大きく",
-            "link": "https://news.yahoo.co.jp/pickup/6597698?source=rss",
-            "detail": "きょうは天気が回復に向かい、晴れ間の戻る所が多いでしょう。"
-          },
-          {
-            "title": "強殺事件 在沖米軍トップ謝罪せず",
-            "link": "https://news.yahoo.co.jp/pickup/6597631?source=rss",
-            "detail": "ジャミン・ワトソン中将は5日午後、古謝玄太知事からの抗議を受け、「深刻な事態。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "日本の制裁受け 露が対抗措置表明",
-            "link": "https://news.yahoo.co.jp/pickup/6597713?source=rss",
-            "detail": "日本によるロシアへの追加制裁を受け、ロシア外務省は「日本にとって関心のある分野を対象に」対抗措置を取ると表明しました。"
-          },
-          {
-            "title": "NY州で緊急事態宣言 はしか増加",
-            "link": "https://news.yahoo.co.jp/pickup/6597694?source=rss",
-            "detail": "全米ではしかの感染者が急増している。"
-          },
-          {
-            "title": "サウジ 集団防衛態勢へ直ちに移行",
-            "link": "https://news.yahoo.co.jp/pickup/6597702?source=rss",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "美容液レベルの成分を手肌にも…",
-            "link": "https://www.yakuji.co.jp/entry140108.html",
-            "detail": ""
-          },
-          {
-            "title": "夏が終わっても紫外線に注意…",
-            "link": "https://www.wwdjapan.com/articles/2515747",
-            "detail": "機能性表示食品から栄養機能食品、サプリメント、医薬品などさまざまな商品があるが、区分によって表示できる機能や特徴は異なる。"
-          },
-          {
-            "title": "ノーベル賞の有力候補、柳沢正史氏…",
-            "link": "https://www.nikkei.com/article/DGXZQOSG247L80U6A920C2000000/",
-            "detail": "成果は新しい仕組みの睡眠薬や過眠症の一種「ナルコレプシー」の原因に対応した世界初の治療薬につながった。"
           }
         ]
       }
