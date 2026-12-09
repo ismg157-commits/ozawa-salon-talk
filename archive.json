@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-09",
+    "heading": "12月9日（水曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高13℃／最低9℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は霧雨",
+            "detail": "最高10℃／最低7℃、降水確率90%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/12（土））は霧雨",
+            "detail": "最高13℃／最低10℃、降水確率22%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "自民党連、２０２７年春統一選の公認候補予定者…",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBXeWdPdi1FdThVV29hci1qUVhmOVdqUmx6VzFlcWlXNDd4QmVEZTV1ZXpiRzQwNU5rRk5iZm02NU12T0dtTm5nWmtQNk1tMGpZVWJFcFpWc2pydVRZeEN6aDhjSDQ5MjBsSDZjeWQtT0hidFBldi0zT05vZWx6QQ?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "千葉・埼玉の３県知事「本社のある東京都に税収…",
+            "link": "https://news.yahoo.co.jp/articles/428b9535f1e8d218f7db6e94422b54dc591e1a7a",
+            "detail": "税収の格差を巡り、東京都に隣接する神奈川、埼玉、千葉の３県知事が７日、それぞれ読売新聞のインタビューに応じた。"
+          },
+          {
+            "title": "研修事業の委託先が不正アクセス…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9GOEVPSWJYWlpsdDk0a2dteVpuQi1kTWFweDVIMk5aNkpxdDIzM0MzUkdtZzdxR19QN2hyb3d6ZVV4eTNETnZ1NzB0cVNPbEhhTkxPQkIxb2UwUGM4SmMtZjhFcHp4MFRWMTVnXw?oc=5",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "皇室典範 元宮内庁研究職の見解",
+            "link": "https://news.yahoo.co.jp/pickup/6605579?source=rss",
+            "detail": "宮内庁書陵部で2019年から2023年にかけて編修課長を務めた 鹿内浩胤氏 が、月刊「文藝春秋」1月号（12月10日発売）に寄稿。"
+          },
+          {
+            "title": "消費減税 与党「逆転可決」の構え",
+            "link": "https://news.yahoo.co.jp/pickup/6605543?source=rss",
+            "detail": "消費税減税関連法案は、現在審議中の参院特別委員会で与党が過半数に満たず、野党の賛同も見込めないため、否決される公算が大きくなっている。"
+          },
+          {
+            "title": "関文科相側 寄付金巡り記載不一致",
+            "link": "https://news.yahoo.co.jp/pickup/6605521?source=rss",
+            "detail": "関芳弘文部科学相が2021年衆院選に際し、自身が代表の自民党支部から受領したとしていた寄付金500万円が…"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "フーシ派 サウジ高層ビルに攻撃か",
+            "link": "https://news.yahoo.co.jp/pickup/6605556?source=rss",
+            "detail": "99階建てで高さ約300メートルのキン。"
+          },
+          {
+            "title": "イランGDP 1年で25%減ると米試算",
+            "link": "https://news.yahoo.co.jp/pickup/6605554?source=rss",
+            "detail": "事】ベセント米財務長官は8日、米財務省で会見し、数億ドル（数百億円）規模のイ。"
+          },
+          {
+            "title": "露拘束の記者の不服申し立て 棄却",
+            "link": "https://news.yahoo.co.jp/pickup/6605533?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "花王「キュレル」GABOB配合の美容液ミスト…",
+            "link": "https://www.fashionsnap.com/article/2026-12-09/curel-new-mist/",
+            "detail": "（医薬部外品、50mL 2420円※編集部調べ）を2027年2月6日に発売する。"
+          },
+          {
+            "title": "アンカー、いびきを紛らわす「睡眠用イヤホン」…",
+            "link": "https://japan.cnet.com/article/35256037/",
+            "detail": "11月の発表資料では2027年1月の発売を予定していた。"
+          },
+          {
+            "title": "2026年のグランプリはSHISEIDO…",
+            "link": "https://www.mensnonno.jp/beauty/beauty-award/822325/",
+            "detail": "&hellip;&hellip;。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-08",
     "heading": "12月8日（火曜日）",
     "sections": [
@@ -6435,117 +6546,6 @@
             "title": "栄養もエネルギーも自分でつくらない微生物「ス…",
             "link": "https://www.tsukuba.ac.jp/journal/biology-environment/20261010000000.html",
             "detail": "生物がどこまで単純になれるのかを考える上で、重要な手がかりとなる発見です。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-09",
-    "heading": "10月9日（金曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は快晴",
-            "detail": "最高24℃／最低16℃、降水確率0%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は快晴",
-            "detail": "最高24℃／最低16℃、降水確率0%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/11（日））は快晴",
-            "detail": "最高25℃／最低17℃、降水確率0%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "県警巡査長、免許証を不正持ち出し…",
-            "link": "https://news.yahoo.co.jp/articles/4b7d6f4ab8ca341c9788ea3c66f180f3f71ad342",
-            "detail": "県警は、入手した目的や経緯を調べる。"
-          },
-          {
-            "title": "県警の警察官が失効免許証を無断で持ち出し…",
-            "link": "https://www.asahi.com/articles/ASVB825C6VB8ULOB00BM.html",
-            "detail": "警備部門の監視対象者の個人情報を確認するために使われていた…"
-          },
-          {
-            "title": "県警の警察官が回収した失効免許証を無断持ち出…",
-            "link": "https://news.yahoo.co.jp/articles/96f3b4925706c8f07c8f4a3f3a1b513d36c791ad",
-            "detail": "神奈川県警保土ケ谷警察署の警備課に所属する20代の男性巡査長は、運転免許の更新の際に…"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "参院幹事長の交代 自民議員が批判",
-            "link": "https://news.yahoo.co.jp/pickup/6598060?source=rss",
-            "detail": "自民党参院幹事長だった石井準一氏を9月の党役員人事で交代させたことを巡って、8日の党参院議員総会で批判が上がった。"
-          },
-          {
-            "title": "参院農水委の開催に応じず 立憲",
-            "link": "https://news.yahoo.co.jp/pickup/6598036?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "医療業界 精神障害の労災3倍に",
-            "link": "https://news.yahoo.co.jp/pickup/6598086?source=rss",
-            "detail": "政府はきょう、過労死の現状や国の対策をまとめた今年の「過労死白書」を閣議決定しました。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "ロシア ICC所長らの引き渡し要求",
-            "link": "https://news.yahoo.co.jp/pickup/6598055?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "米国防総省 銃殺刑を生配信へ",
-            "link": "https://news.yahoo.co.jp/pickup/6598082?source=rss",
-            "detail": "基地で銃を乱射して13人を殺害し、殺人罪などで死刑判決を受けた元軍医ニダ。"
-          },
-          {
-            "title": "韓国とウクライナ 対立深まる背景",
-            "link": "https://news.yahoo.co.jp/pickup/6598034?source=rss",
-            "detail": "発端はロシアに派兵された北朝鮮軍の捕虜をめぐる問題だが、今度は韓国からロシアへの石油製品輸出疑惑に飛び火した。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "宝石のように肌を磨き上げる「スキンケア」コフ…",
-            "link": "https://www.kateigaho.com/migaku/biyou/183036",
-            "detail": ""
-          },
-          {
-            "title": "北山宏光、難役続きに感謝…",
-            "link": "https://www.tv-tokyo.co.jp/plus/drama/entry/202610/20131.html",
-            "detail": "10月7日（水）にスタートした水ドラ25「私があなたといる理由２～グアムを訪れた８人の男女の10日間～」（毎週水曜深夜1時）。"
-          },
-          {
-            "title": "「beyond NORMAL.…",
-            "link": "https://prtimes.jp/main/html/rd/p/000000039.000127340.html",
-            "detail": ""
           }
         ]
       }
