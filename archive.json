@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-10",
+    "heading": "12月10日（木曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高9℃／最低7℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高13℃／最低8℃、降水確率98%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/12（土））はくもり",
+            "detail": "最高14℃／最低10℃、降水確率24%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "茅ヶ崎市の薬局に80代女性運転の乗用車突っ込…",
+            "link": "https://newsdig.tbs.co.jp/articles/-/3140610",
+            "detail": "男性は意識がない状態で病院に運ばれたということです。"
+          },
+          {
+            "title": "大学チームエントリー 1年生は最多7人…",
+            "link": "https://news.yahoo.co.jp/articles/50881a0d1b126b51c843a9bec5c27758e0405bab",
+            "detail": "◇第103回東京箱根間往復大学駅伝競走(2027年1月2日往路、3日復路)2027年1月2、3日に開催される第103回箱根駅伝。"
+          },
+          {
+            "title": "職員に冬のボーナス 平均支給額は９８万円…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE8zQzF4OWZGTXMwT0ZRU1IxclZBRHB1LURQRFN0UndBLTRYU29wX3JreFhTUmhYQW9VYTU2eDR1N3hIcEl4NVRoX0VaaDNvZ0dDQlJwNFdoOEw4ZHBUUThQUmdXMWdjS1dkb3FvNA?oc=5",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "安保関連費「GDP比3%」の方針",
+            "link": "https://news.yahoo.co.jp/pickup/6605657?source=rss",
+            "detail": "現行文書の２％から引き上げ、抑止力強化を。"
+          },
+          {
+            "title": "拘束記者の母「とてもショック」",
+            "link": "https://news.yahoo.co.jp/pickup/6605678?source=rss",
+            "detail": "ロシアの情報・治安機関「連邦保安局（ＦＳＢ）」にスパイ容疑で拘束された北海道新聞社の今井裕紀記者（３４）の母親が１０日…"
+          },
+          {
+            "title": "連合会長 立憲系の再結集に期待",
+            "link": "https://news.yahoo.co.jp/pickup/6605681?source=rss",
+            "detail": "立憲民主党の水岡俊一代表は10日、支持団体である連合の芳野友子会長と党本部で会談し…"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "道新記者 3/13まで勾留延長決定",
+            "link": "https://news.yahoo.co.jp/pickup/6605651?source=rss",
+            "detail": "ロシア当局に拘束されている北海道新聞の記者について、モスクワの裁判所は勾留期限を来年3月13日まで延長する決定を出しました。"
+          },
+          {
+            "title": "露拘束記者 パパは元気だと伝えて",
+            "link": "https://news.yahoo.co.jp/pickup/6605659?source=rss",
+            "detail": "ロシアの情報・治安機関「連邦保安局（ＦＳＢ）」にスパイ容疑で拘束された北海道新聞社の今井裕紀記者（３４）について…"
+          },
+          {
+            "title": "イスラエル新政権発足秒読み 焦点",
+            "link": "https://news.yahoo.co.jp/pickup/6605701?source=rss",
+            "detail": "現地報道によると、10日に議会で信任投票が行われる見込みで、賛成多数で支。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "唇の“スキンケアタイム”まで美しく…",
+            "link": "https://i-voce.jp/feed/5291018/",
+            "detail": "心躍るスタイリッシュなビジュアル、頼もしい保湿力、そして極上の使い心地。"
+          },
+          {
+            "title": "キールズ人気「美白美容液」27年春進化…",
+            "link": "https://www.fashion-press.net/news/154475",
+            "detail": ""
+          },
+          {
+            "title": "「朝、声がかすれる・喉が違和感」は乾燥だけ？…",
+            "link": "https://newscast.jp/smart/news/8275061",
+            "detail": "ニュースをメディアだけではなくSNSで拡散。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-09",
     "heading": "12月9日（水曜日）",
     "sections": [
@@ -6435,117 +6546,6 @@
             "title": "ジェトロ、「バンコク日本博」で日本の化粧品・…",
             "link": "https://www.jetro.go.jp/biznews/2026/10/101e166e185f04c7.html",
             "detail": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-10",
-    "heading": "10月10日（土曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は快晴",
-            "detail": "最高24℃／最低16℃、降水確率0%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は快晴",
-            "detail": "最高25℃／最低17℃、降水確率0%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/12（月））は晴れ",
-            "detail": "最高25℃／最低18℃、降水確率0%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "英語学習にAIアプリ…",
-            "link": "https://news.yahoo.co.jp/articles/f990ec9aad83ff99cb3f14c1645cceb6c73c5f77",
-            "detail": "ＡＩキャラクターを相手にした英会話のトレーニングや英作文の自動添削などが可能で、自分のペースで主体。"
-          },
-          {
-            "title": "県警の警察官が回収した運転免許証を無断持ち出…",
-            "link": "https://news.tv-asahi.co.jp/news_society/articles/000538904.html",
-            "detail": "捜査関係者によりますと、神奈川県警保土ケ谷警察。"
-          },
-          {
-            "title": "県警の警察官のリュックから期限切れ免許証約3…",
-            "link": "https://newsdig.tbs.co.jp/articles/-/3000477",
-            "detail": "捜査関係者によりますと、外部に持ち出された運転免許証は更新で訪れた市民から回収した…"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "簗大臣お支えチーム 農水省新設",
-            "link": "https://news.yahoo.co.jp/pickup/6598189?source=rss",
-            "detail": "簗氏をめぐっては当該発言とは別に、公職選挙法違反の疑いがあ。"
-          },
-          {
-            "title": "簗氏「国交省にやらせる」 24年に",
-            "link": "https://news.yahoo.co.jp/pickup/6598180?source=rss",
-            "detail": "国からの道路予算を「カットした」と発言したと報道され、その後に予算削減の働きかけは否定した簗（やな）和生農林水産相が…"
-          },
-          {
-            "title": "文科相 議員会館内でパーティーか",
-            "link": "https://news.yahoo.co.jp/pickup/6598193?source=rss",
-            "detail": "ていたとみられることが9日、判明した。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "米 ICC本体を制裁対象⁠に指定",
-            "link": "https://news.yahoo.co.jp/pickup/6598196?source=rss",
-            "detail": "ＩＣＣにサービスを提供する企業も制裁対象となる‌。"
-          },
-          {
-            "title": "制裁対象指定 ICC赤根所長が声明",
-            "link": "https://news.yahoo.co.jp/pickup/6598208?source=rss",
-            "detail": "アメリカのトランプ政権がICC（国際刑事裁判所）の「本体」を制裁対象としたことに対し…"
-          },
-          {
-            "title": "露 米や世界向けの軽油供給開始へ",
-            "link": "https://news.yahoo.co.jp/pickup/6598216?source=rss",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "最も栄養豊富なのは？…",
-            "link": "https://weathernews.jp/news/202610/040231/",
-            "detail": "低カロリーなだけでなく、美容や健康に嬉しい栄養が含まれています。"
-          },
-          {
-            "title": "「お酒はやめなくていい」睡眠学者・柳沢正史が…",
-            "link": "https://diamond.jp/articles/-/400292",
-            "detail": "ノーベル賞の登竜門・ラスカー賞受賞で話題！"
-          },
-          {
-            "title": "栄養もエネルギーも自分でつくらない微生物「ス…",
-            "link": "https://www.tsukuba.ac.jp/journal/biology-environment/20261010000000.html",
-            "detail": "生物がどこまで単純になれるのかを考える上で、重要な手がかりとなる発見です。"
           }
         ]
       }
