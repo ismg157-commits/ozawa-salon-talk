@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-11",
+    "heading": "12月11日（金曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は霧雨",
+            "detail": "最高12℃／最低6℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日はくもり",
+            "detail": "最高14℃／最低9℃、降水確率44%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/13（日））はくもり",
+            "detail": "最高11℃／最低6℃、降水確率39%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "夏の甲子園V経験の古豪…",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4yazB2cVV3QnJtVXpaUm13aDA5TDBtVUJ3bFJsWXJxdDNlYk45QUdqeEhsaGZZTy1MT3ZVelRFYzFVeWN6OVU1NlFfYXMxMklYdDdCbjhOUjNWNHFZMXBFVXlzaVVzMHJMTmhkSENiWFo2cGEySW1UNWpEVUZMdTQ?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "ミュージカル「Vibrant…",
+            "link": "https://www.pref.kanagawa.jp/docs/yi4/prs/r9742287.html",
+            "detail": ""
+          },
+          {
+            "title": "横須賀市長選挙 男性市議が立候補表明（tvk…",
+            "link": "https://news.yahoo.co.jp/articles/0cfe0b087c48e88a9bfe35db8334118c08016b9e",
+            "detail": "立候補を表明した竹岡力さんは横須賀市出身の３３歳。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "安保関連費5年総額80兆円超 調整",
+            "link": "https://news.yahoo.co.jp/pickup/6605778?source=rss",
+            "detail": "31年度には国内総生産（GDP）比3％程度とする方針を掲げる見通しだ。"
+          },
+          {
+            "title": "私的訓練 小泉防衛相「強い怒り」",
+            "link": "https://news.yahoo.co.jp/pickup/6605845?source=rss",
+            "detail": "小泉防衛大臣は11日、長野県松本市で陸上自衛隊員が参加した「私的な訓。"
+          },
+          {
+            "title": "東大「国際卓越研究大」に落選",
+            "link": "https://news.yahoo.co.jp/pickup/6605879?source=rss",
+            "detail": "同省の有識者会議による審査の結果、研究費の配分を決める戦略などの具体化が不十。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "イスラエルに新政権 中東への影響",
+            "link": "https://news.yahoo.co.jp/pickup/6605860?source=rss",
+            "detail": "イスラエルで軍の元参謀総長のアイゼンコット氏を首相とする連立政権が誕生した。"
+          },
+          {
+            "title": "イスラエル新政権 今後の焦点は",
+            "link": "https://news.yahoo.co.jp/pickup/6605791?source=rss",
+            "detail": "これにより、長年、中東情勢に大きな影響を与えてきたネタニヤフ氏は退陣するこ。"
+          },
+          {
+            "title": "正気でない トランプ氏がFRB批判",
+            "link": "https://news.yahoo.co.jp/pickup/6605822?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "素顔をもっと好きになる…",
+            "link": "https://t.co/jetVaiNRkL",
+            "detail": ""
+          },
+          {
+            "title": "“いつ塗る？” 医師が選び方・使い方を伝授…",
+            "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQa1k3cjhUTTlITnlEVTZWRkhBTkJmTlZMeEhTdF9ESy1TUGYyaFBXV3VPYkpRVVJWNzJyR2pWWWVHdW9oOUExdjdORWRWd1dwOWZNN0tITGNldzFBcDNtUFRGQmV1am8wV0RMd2VKOUp0V2lzS3V1dTg1cXMzeTRnUUd4M2tpOEZWRHNpREtNeUl2b2VDTkxOeGZILWY?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "「カネボウ」が人気美容液洗顔の2027年新春…",
+            "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1DTWhMcHI5ZEI0TWdGZG81a0prZnA3MF9yVy1TdGU0bDROdVRtNWR1MkpIX2pTeEVEZWY0YS1jZTlpZ2dtWVVhWVk5M2N4R2M2ME5UUVZDZGgxbGw3VTFCUFNud0pVQ3pGbkJkYTAzamR4TUZweW4yNXNnaWlUNnM?oc=5",
+            "detail": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-10",
     "heading": "12月10日（木曜日）",
     "sections": [
@@ -6433,117 +6544,6 @@
           },
           {
             "title": "「バンコク日本博」で日本の化粧品・美容関連商…",
-            "link": "https://www.jetro.go.jp/biznews/2026/10/101e166e185f04c7.html",
-            "detail": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-11",
-    "heading": "10月11日（日曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は晴れ",
-            "detail": "最高25℃／最低17℃、降水確率0%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は晴れ時々くもり",
-            "detail": "最高24℃／最低18℃、降水確率0%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/17（土））はくもり",
-            "detail": "最高22℃／最低18℃、降水確率12%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "[国スポ少年男子]登録メンバー",
-            "link": "https://web.gekisaka.jp/news/kokutai/detail/?460612-460612-fl",
-            "detail": ""
-          },
-          {
-            "title": "地域展開で部員が費用負担も 内の３市で該当…",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4zQzdsc3k2djVNRjlKSG9zcElHM2Q3NzBHUWRjUTJaM3B0Z0pyWUlPMTd4Qjl0clBOTGktbU5NRWhKUjdkZVgweFUydWNfZDR6YmlWcEtWNHFVbl8xQUxRRFc5eVJXclE?oc=5",
-            "detail": ""
-          },
-          {
-            "title": "県警の警察官が回収した運転免許証を無断持ち出…",
-            "link": "https://news.tv-asahi.co.jp/news_society/articles/000538904.html",
-            "detail": "捜査関係者によりますと、神奈川県警保土ケ谷警察。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "外相 赤根・ルビオ両氏と電話協議",
-            "link": "https://news.yahoo.co.jp/pickup/6598307?source=rss",
-            "detail": "茂木敏充外相は10日夜、米政府が国際刑事裁判所（ICC、本部＝オランダ・ハーグ）を制裁対象にしたことを受け、ICCの赤根智子所長…"
-          },
-          {
-            "title": "西山白玲 棋士になる権利行使保留",
-            "link": "https://news.yahoo.co.jp/pickup/6598284?source=rss",
-            "detail": "将棋の西山朋佳白玲＝清麗、女流名人、女流王将＝に福間香奈女流四冠＝女王、女流王座、女流王位…"
-          },
-          {
-            "title": "いい迷惑 農相に地元から苦言続出",
-            "link": "https://news.yahoo.co.jp/pickup/6598280?source=rss",
-            "detail": "簗（やな）和生農林水産相の「予算カット」発言をめぐり、簗氏の地元の栃木県で10日、自民党県連の政治資金パーティーがあった。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "米大統領 製油所攻撃巡りウに警告",
-            "link": "https://news.yahoo.co.jp/pickup/6598320?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "米がICC制裁 日本など8カ国反対",
-            "link": "https://news.yahoo.co.jp/pickup/6598255?source=rss",
-            "detail": "外務省は10日未明、米国が国際刑事裁判所（ICC）への制裁を決定したことを受けて、英仏などの7カ国と、ICCの支持を訴える外相共同声明を出した。"
-          },
-          {
-            "title": "米長官 ICCの「資金源断ちきる」",
-            "link": "https://news.yahoo.co.jp/pickup/6598289?source=rss",
-            "detail": "ルビオ国務長官は声明で「資金源を断ちきる」と表明した。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "最も栄養豊富なのは？…",
-            "link": "https://weathernews.jp/news/202610/040231/",
-            "detail": "低カロリーなだけでなく、美容や健康に嬉しい栄養が含まれています。"
-          },
-          {
-            "title": "美容医療発想の【新作スキンケア】IC.U・エ…",
-            "link": "https://lee.hpplus.jp/column/3759076/",
-            "detail": ""
-          },
-          {
-            "title": "ジェトロ、「バンコク日本博」で日本の化粧品・…",
             "link": "https://www.jetro.go.jp/biznews/2026/10/101e166e185f04c7.html",
             "detail": ""
           }
