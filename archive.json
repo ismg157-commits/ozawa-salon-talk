@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-13",
+    "heading": "12月13日（日曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高11℃／最低7℃、降水確率69%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高8℃／最低6℃、降水確率100%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/19（土））は雨",
+            "detail": "最高13℃／最低7℃、降水確率63%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "鎌倉市、民間バス減便で臨時便…",
+            "link": "https://www.nikkei.com/article/DGXZQOCC304OE0Q6A131C2000000/",
+            "detail": "いわゆる「2024年問題」と呼ばれる運転手不足によるバス路線廃止の波が大都市圏にも迫っている。"
+          },
+          {
+            "title": "鎌倉 鶴岡八幡宮で「煤払い」",
+            "link": "https://news.web.nhk/newsweb/na/nd-20261213de90832",
+            "detail": "12月13日は正月の準備を始める「事始め」の日とされています。"
+          },
+          {
+            "title": "の県立高校全１３３校の進路…",
+            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE0zaUxEZGw0SFVEYWFYd3l0YUtEVlRRMUVCYXJiVmF3dlFwcHFlLXU4b2VEVTR1ZEcwbV9qUW51VmdLbWhQMHc0WmxlT1Q1NzVBOWFLUnFMRFFIbFJFdnc2ZlJyeWRncjNCMVNjOA?oc=5",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "九州南部や沖縄など 竜巻に注意",
+            "link": "https://news.yahoo.co.jp/pickup/6606071?source=rss",
+            "detail": "きょう13日(日)の夜からあす14日(月)にかけて、低気圧が本州の南岸付近を進む見込みです。"
+          },
+          {
+            "title": "再処理工場 完成約2年延期で調整",
+            "link": "https://news.yahoo.co.jp/pickup/6606045?source=rss",
+            "detail": "1993年の着工以来、延期は28回目。"
+          },
+          {
+            "title": "新潜水艦に極超音速弾を配備 調整",
+            "link": "https://news.yahoo.co.jp/pickup/6606060?source=rss",
+            "detail": "居場所が探知されにくい潜水艦から打撃力の高いミサイルを。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "南京事件式典 演説で日本批判が増",
+            "link": "https://news.yahoo.co.jp/pickup/6606087?source=rss",
+            "detail": "昨年同様、最高指導部メンバーの出席はなかったが、今年は政府高。"
+          },
+          {
+            "title": "露大統領 オンラインでG20参加へ",
+            "link": "https://news.yahoo.co.jp/pickup/6606090?source=rss",
+            "detail": "ルド・トランプ米大統領は12日、ロシアのウラジーミル・プーチン大統領が来週の2。"
+          },
+          {
+            "title": "トランプ氏 ウ大統領に訪露要求か",
+            "link": "https://news.yahoo.co.jp/pickup/6606057?source=rss",
+            "detail": "ル・タイムズ（電子版）は12日、トランプ米大統領がウクライナのゼレンスキー大統。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "オルビスがプレステージ市場に参入…",
+            "link": "https://www.fashionsnap.com/article/2026-12-13/relogy-new-brand-skincare/",
+            "detail": "オルビスが、新ブランド「リロジー（RELOGY）」を2027年2月20日に発売する。"
+          },
+          {
+            "title": "「ユンス」が人気シートマスクの大容量ボックス…",
+            "link": "https://www.wwdjapan.com/articles/2573838",
+            "detail": "ロフト（LOFT）では現在先行販売を行っている。"
+          },
+          {
+            "title": "1位はコスメデコルテの最高級ライン「ＡＱ…",
+            "link": "https://www.mensnonno.jp/beauty/825519/",
+            "detail": "メンズ美容最新事情をチェックしよう！"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-12",
     "heading": "12月12日（土曜日）",
     "sections": [
@@ -6435,117 +6546,6 @@
             "title": "公開講座「低栄養up",
             "link": "https://www.sagami-wu.ac.jp/info/20261013_10/",
             "detail": "相模女子大学は、創立120年になる幼稚部から大学院までの総合学園として、「高潔善美」を建学の精神に、発想力を養い…"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-13",
-    "heading": "10月13日（火曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は晴れ時々くもり",
-            "detail": "最高23℃／最低17℃、降水確率4%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は雨",
-            "detail": "最高25℃／最低20℃、降水確率40%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/17（土））はくもり",
-            "detail": "最高23℃／最低18℃、降水確率21%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "（）横浜市中区根岸町３丁目でつきまとい…",
-            "link": "https://topics.smt.docomo.ne.jp/article/fushinsha_joho/region/fushinsha_joho-1482549901088129858",
-            "detail": ""
-          },
-          {
-            "title": "[国スポ少年男子]今大会屈指のタレント力誇る…",
-            "link": "https://news.yahoo.co.jp/articles/3fb04a6a6d8a1996233d2d8c8da60474d920cb7c",
-            "detail": ""
-          },
-          {
-            "title": "薪能で幽玄の世界堪能 伊勢原市",
-            "link": "https://sp.m.jiji.com/article/show/3887908",
-            "detail": "大山火祭薪能は、約３００年前の元禄時代に始まったとされる「大山能」を受け継ぐ神事芸能。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "議員会館でパーティー 文科相謝罪",
-            "link": "https://news.yahoo.co.jp/pickup/6598592?source=rss",
-            "detail": "衆院は会館内でのパーティー開催を禁止しているが。"
-          },
-          {
-            "title": "予算委 野党は簗氏の発言を追及へ",
-            "link": "https://news.yahoo.co.jp/pickup/6598573?source=rss",
-            "detail": "野党は簗農林水産大臣の「予算カット」発言などを問題視していて、厳しく追及します。"
-          },
-          {
-            "title": "中露朝が連動し日本批判 政府警戒",
-            "link": "https://news.yahoo.co.jp/pickup/6598555?source=rss",
-            "detail": "高市首相は国連総会で、国連憲章の「旧敵国条項」の削除を求めたが、３か国は足並みをそろえ、。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "ICC制裁 赤根智子所長がコメント",
-            "link": "https://news.yahoo.co.jp/pickup/6598542?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "平和賞のピレイ氏 ICC職員を激励",
-            "link": "https://news.yahoo.co.jp/pickup/6598576?source=rss",
-            "detail": "今年のノーベル平和賞受賞が決まったインド系南アフリカ人の法律家ナビ・ピレイ氏（85）が12日…"
-          },
-          {
-            "title": "英基地事件はイラン関与 共同声明",
-            "link": "https://news.yahoo.co.jp/pickup/6598574?source=rss",
-            "detail": "で、テロを準備した疑いで7人の男が逮捕された事件で、イギリスやアメリカなど2。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "食べる前のひと手間でキノコの栄養価はさらに高…",
-            "link": "https://natgeo.nikkeibp.co.jp/atcl/news/26/100900557/",
-            "detail": "また、あるひと工夫で増やせる栄養もある。"
-          },
-          {
-            "title": "栄養もエネルギーも自分でつくらない微生物「ス…",
-            "link": "https://www.kyoto-u.ac.jp/ja/research-news/2026-10-13-1",
-            "detail": ""
-          },
-          {
-            "title": "国内に実店舗を持たない日本発スキンケア「20…",
-            "link": "https://prtimes.jp/main/html/rd/p/000000252.000019564.html",
-            "detail": ""
           }
         ]
       }
