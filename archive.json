@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-14",
+    "heading": "12月14日（月曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高9℃／最低6℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高8℃／最低5℃、降水確率65%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/19（土））はくもり",
+            "detail": "最高11℃／最低7℃、降水確率56%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "逗子市長選で落選の菊池俊一氏「敗因まだ分から…",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBVVDB1aTNzNXhJUjl2WjJNMm1tRlQxMENmbnVhSGVkcEJqWGN4UklLaDNyZEVGYUM2aFB0ajV2RVVpa2ZQM2EyQ3YyeWgybVBqdWZqQndBZzFlVlZRQ0p4N3lQMktfa3JZRmxMbnVwb0xGLUlpQnFHS2FOSWI5UQ?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "逗子市長選、元市議の高野氏が初当選…",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBGd3RBbGlFa21aeDRqZEFWa1BJRFVlSFRuUXh3WHROOEF5cF9GSVNYZW1XNDlYSGFyUEYtaUszLVBIQUNibnpET3lLai1lR3I5cmM3MFVWSUk3NGVQamN6eGdmUEpQUHZyeGw5ZU93?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "“ダービー”は横浜キヤノンイーグルスに軍配…",
+            "link": "https://rugby-rp.com/2026/12/13/domestic/149498",
+            "detail": "■NTTリーグワン2026-27 D1 第1節12月13日＠相模原ギオンスタジアム（神奈川）【横浜E 31－1。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "特別防衛監察を実施へ 防衛相表明",
+            "link": "https://news.yahoo.co.jp/pickup/6606225?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "消費減税法案 参院で可決・成立",
+            "link": "https://news.yahoo.co.jp/pickup/6606197?source=rss",
+            "detail": "消費税が導入されて以来、初めて税率が引き下げられることになります。"
+          },
+          {
+            "title": "常陸宮さまが入院 脳梗塞と診断",
+            "link": "https://news.yahoo.co.jp/pickup/6606207?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "ウ大統領G20招待されず 米国と溝",
+            "link": "https://news.yahoo.co.jp/pickup/6606219?source=rss",
+            "detail": "主要20カ国・地域首脳会議（G20サミット）が米南部マイアミで14～15日に開かれるが…"
+          },
+          {
+            "title": "中国で拘束の邦人製薬社員が帰国",
+            "link": "https://news.yahoo.co.jp/pickup/6606189?source=rss",
+            "detail": "男性は直ちに国外退去処分となり、日本に帰国した。"
+          },
+          {
+            "title": "中国最大級の航空ショー 識者分析",
+            "link": "https://news.yahoo.co.jp/pickup/6606229?source=rss",
+            "detail": "過去最大規模となった今回は、3000点を超える装備品などが展示され、約1割が初出展だった。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "髙田万由子さんが「アルビオン」の美容クリーム…",
+            "link": "https://www.kateigaho.com/migaku/biyou/183544",
+            "detail": ""
+          },
+          {
+            "title": "「キールズ」が売上No.1の美白美容液を刷新…",
+            "link": "https://www.fashionsnap.com/article/2026-12-14/kiehls-bright-renewal/",
+            "detail": "美白とハリを両立する「光設計 3次元アプローチ」を採用し、内側から光を返す発光ツヤ肌を目指す。"
+          },
+          {
+            "title": "コスメを買うなら【西武池袋本店の3階】…",
+            "link": "https://i-voce.jp/feed/5275626/",
+            "detail": "気になるアイテムを存分に試しながら美にどっぷり浸れるこの空間は、まさに美容好きの聖地！"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-13",
     "heading": "12月13日（日曜日）",
     "sections": [
@@ -6445,107 +6556,6 @@
             "title": "戸田恵梨香さん、通常版とSpecial…",
             "link": "https://prtimes.jp/main/html/rd/p/000009052.000001719.html",
             "detail": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-14",
-    "heading": "10月14日（水曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "天気の話題を取得できませんでした",
-            "detail": "",
-            "link": ""
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "[国スポ少年女子]が初出場初優勝の偉業達成!…",
-            "link": "https://news.yahoo.co.jp/articles/19803d5b5759f2395b628a83ec6934505e03b994",
-            "detail": ""
-          },
-          {
-            "title": "秦野市の緊急情報メールに不正アクセス…",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5OOU1lMVNtR0Jnb1Z4WjNwNGhMQnd3UkRsRThhWk1kYTdTOFp0SUdORDU4dVJyY293TlRXRzhBVk5YQmtrY0dPaC1tdncxTjJGQVA4dVlLZVFTNE42N242REN1dk9XUjFtc19IdA?oc=5",
-            "detail": ""
-          },
-          {
-            "title": "横須賀市「防災情報メール」などの個人情報漏洩…",
-            "link": "https://news.tv-asahi.co.jp/news_society/articles/000539887.html",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "簗氏答弁受け 選管「あり得ない」",
-            "link": "https://news.yahoo.co.jp/pickup/6598637?source=rss",
-            "detail": "げについて説明した10月13日午前の国会答弁について、地元の栃木県選挙管理委員。"
-          },
-          {
-            "title": "食事券発行の需要喚起策 見送りへ",
-            "link": "https://news.yahoo.co.jp/pickup/6598655?source=rss",
-            "detail": "恩恵が大規模事業者に偏る可能性があり、支援の実効。"
-          },
-          {
-            "title": "東大学長選 教職員有志が説明要望",
-            "link": "https://news.yahoo.co.jp/pickup/6598647?source=rss",
-            "detail": "東京大が次期学長に学内投票で2位だった大学院総合文化研究科の藤垣裕子教授を選出したことを巡り、東京大の教職員有志が選考会議のメンバーらに…"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "道新記者をサハリンで拘束 露当局",
-            "link": "https://news.yahoo.co.jp/pickup/6598670?source=rss",
-            "detail": "ロシアの防衛能力に関する情報を収集したと主張し、記者を。"
-          },
-          {
-            "title": "韓国で切り付け事件 1人心肺停止",
-            "link": "https://news.yahoo.co.jp/pickup/6598625?source=rss",
-            "detail": "韓国のソウル近郊・仁川の商業施設で13日午後、切りつけ事件があり、8人がケガをし、このうち1人が心肺停止だということです。"
-          },
-          {
-            "title": "写真大手ゲッティ 米破産法申請へ",
-            "link": "https://news.yahoo.co.jp/pickup/6598683?source=rss",
-            "detail": "スポーツを含めた主要国際ニュースの。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "池上彰のSTEAM教育革新…",
-            "link": "https://www.nikkei.com/article/DGXZQOCD072JK0X01C26A0000000/",
-            "detail": "今回は「『睡眠』で学びを呼び覚ませ！"
-          },
-          {
-            "title": "美容エディターが選ぶ…",
-            "link": "https://www.kateigaho.com/migaku/biyou/183146",
-            "detail": ""
-          },
-          {
-            "title": "公開講座「低栄養up",
-            "link": "https://www.sagami-wu.ac.jp/info/20261013_10/",
-            "detail": "相模女子大学は、創立120年になる幼稚部から大学院までの総合学園として、「高潔善美」を建学の精神に、発想力を養い…"
           }
         ]
       }
