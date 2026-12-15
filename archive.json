@@ -1,5 +1,100 @@
 [
   {
+    "id": "2026-12-16",
+    "heading": "12月16日（水曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は晴れ時々くもり",
+            "detail": "最高9℃／最低5℃、降水確率37%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高7℃／最低4℃、降水確率100%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/19（土））はくもり",
+            "detail": "最高10℃／最低7℃、降水確率8%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": []
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "日米中首脳が貿易巡り応酬 G20",
+            "link": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "減税巡る外食支援策に難 識者指摘",
+            "link": "https://news.yahoo.co.jp/pickup/6606359?source=rss",
+            "detail": "2026年12月14日、食料品の消費税率を引き下げる関連法が成立した。"
+          },
+          {
+            "title": "福岡県議会のハワイ視察前泊時…",
+            "link": "https://www.yomiuri.co.jp/national/20261215-GYT1T00081/",
+            "detail": "「やってはいけないことだが断り切れなかっ。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "「トランプ色」のG20 議論の焦点",
+            "link": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
+            "detail": "主要20カ国・地域首脳会議（G20サミット）が14日、米南部フロリダ州マイアミで2日間の日程で開幕した。"
+          },
+          {
+            "title": "G20初日 異例の「フルオープン」",
+            "link": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
+            "detail": "議長国を務めた米国のトランプ大統領の意向だった可能性がある。"
+          },
+          {
+            "title": "露とウ最大規模の捕虜交換へ 報道",
+            "link": "https://news.yahoo.co.jp/pickup/6606381?source=rss",
+            "detail": "ベラルーシ国営ベルタ通信が報じた。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "紀ノ国屋、クリスマスにぴったり「じっくりコト…",
+            "link": "https://news.yahoo.co.jp/articles/fd561dfe7620ce49ec0f8a64c4b8102e5afd44c0?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "羽田空港、「千歳空港→札幌」のJRきっぷ券売…",
+            "link": "https://news.yahoo.co.jp/articles/d1800d4967b75178659da6b059474c46896e4f22?source=rss",
+            "detail": "第1ターミナルは15番ゲート付近、第。"
+          },
+          {
+            "title": "娘の参拝姿を『何気なく撮影』⇒…",
+            "link": "https://news.yahoo.co.jp/articles/f93b42facc8225b7c5da8ef4874b5026b29099a8?source=rss",
+            "detail": "三重県の椿大神社を訪れた父親が、娘の参拝中の後ろ姿を撮影した。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-14",
     "heading": "12月14日（月曜日）",
     "sections": [
@@ -6445,117 +6540,6 @@
             "title": "「月収140万円」美容医療に流れる医師…",
             "link": "https://www.nikkei.com/article/DGXZQOUA295ZT0Z20C26A6000000/",
             "detail": "都市部を中心に求人はコロナ禍以前の6倍超に急増し、厚待遇もあって若手や地方の人材の転職が相次ぐ。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-15",
-    "heading": "10月15日（木曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は晴れ時々くもり",
-            "detail": "最高21℃／最低17℃、降水確率6%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日はくもり",
-            "detail": "最高24℃／最低17℃、降水確率8%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/17（土））は晴れ",
-            "detail": "最高23℃／最低18℃、降水確率0%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "藤沢、綾瀬、横須賀……",
-            "link": "https://news.yahoo.co.jp/articles/59e27d606263edce6135a651121112fbcbe34955",
-            "detail": "藤沢市は14日、市民に防災情報や健康に関する情報を伝えるメールマガジンに不正アクセスがあり、登録した市民の個人情報が漏えい。"
-          },
-          {
-            "title": "内自治体 委託会社に不正アクセス…",
-            "link": "https://www.tokyo-np.co.jp/article/521670",
-            "detail": "自治体の防災情報などを配信するサービスを手がけるアルカディア（大阪府箕面市）が不正アクセスを受けた影響で、同社と契約する神奈川県内自治...。"
-          },
-          {
-            "title": "「安全・安心メール」の個人情報漏えいの可能性…",
-            "link": "https://news.tv-asahi.co.jp/news_society/articles/000539842.html",
-            "detail": "正アクセスがあり、約1万1000人の個人情報などが漏洩（ろうえい）した可能性がある。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "簗農相が辞表提出 事実上の更迭か",
-            "link": "https://news.yahoo.co.jp/pickup/6598765?source=rss",
-            "detail": "簗農林水産大臣は、選挙期間中に無料でシャトルバスで支持者を送迎した問題などをめぐり、高市総理大臣に辞表を提出しました。"
-          },
-          {
-            "title": "簗農相の辞任 なぜこのタイミング",
-            "link": "https://news.yahoo.co.jp/pickup/6598808?source=rss",
-            "detail": "14日午後、簗農水大臣が高市総理との面会を終え、辞表を提出した。"
-          },
-          {
-            "title": "農相辞任「当然」地元有権者怒り",
-            "link": "https://news.yahoo.co.jp/pickup/6598798?source=rss",
-            "detail": "辞任した簗和生農林水産相（47）の地元、衆院栃木3区の有権者からは「姑息（こそく）な発言」「辞めて当然」など厳しい声が相次いだ。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "ウのEU加盟 ハンガリー反対撤回",
-            "link": "https://news.yahoo.co.jp/pickup/6598724?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "銃殺刑の配信 米大統領が中止検討",
-            "link": "https://news.yahoo.co.jp/pickup/6598700?source=rss",
-            "detail": "（CNN） 米テキサス州の陸軍基地で起きた銃撃事件に関連して…"
-          },
-          {
-            "title": "海峡で機雷接触の貨物船沈没 報道",
-            "link": "https://news.yahoo.co.jp/pickup/6598794?source=rss",
-            "detail": "APは、2月末に始まった米国との戦闘でイラン側が船舶沈没を明らかにしたのは。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "ボトックス、ヒアルロン酸のリスク",
-            "link": "https://www.smartnews.com/news/article/5001284986750378990-%E3%80%90%E3%82%84%E3%81%A3%E3%81%A6%E3%81%AF%E3%81%84%E3%81%91%E3%81%AA%E3%81%84%E7%BE%8E%E5%AE%B9%E5%8C%BB%E7%99%82%E3%80%91%E3%83%9C%E3%83%88%E3%83%83%E3%82%AF%E3%82%B9%E3%80%81%E3%83%92%E3%82%A2%E3%83%AB%E3%83%AD%E3%83%B3%E9%85%B8%E3%81%AE%E3%83%AA%E3%82%B9%E3%82%AF",
-            "detail": "「あの人、整形しているんだって」と噂話になるのも今や昔。"
-          },
-          {
-            "title": "Sleep Health Seminar…",
-            "link": "https://okayamas.johas.go.jp/2026-1214s/",
-            "detail": "産業保健職に必要な睡眠の基礎知識から、職域における睡眠時無呼 …"
-          },
-          {
-            "title": "戸田恵梨香さん、通常版とSpecial…",
-            "link": "https://prtimes.jp/main/html/rd/p/000009052.000001719.html",
-            "detail": ""
           }
         ]
       }
