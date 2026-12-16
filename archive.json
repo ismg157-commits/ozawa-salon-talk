@@ -9,17 +9,17 @@
         "items": [
           {
             "title": "今日は晴れ時々くもり",
-            "detail": "最高9℃／最低5℃、降水確率37%。神奈川（横浜）の目安です。",
+            "detail": "最高9℃／最低6℃、降水確率13%。神奈川（横浜）の目安です。",
             "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
           },
           {
             "title": "明日は雨",
-            "detail": "最高7℃／最低4℃、降水確率100%。",
+            "detail": "最高11℃／最低5℃、降水確率100%。",
             "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
           },
           {
-            "title": "週末（12/19（土））はくもり",
-            "detail": "最高10℃／最低7℃、降水確率8%。お出かけの話のきっかけに。",
+            "title": "週末（12/19（土））は晴れ時々くもり",
+            "detail": "最高11℃／最低7℃、降水確率3%。お出かけの話のきっかけに。",
             "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
           }
         ]
@@ -27,26 +27,42 @@
       {
         "label": "神奈川",
         "tone": "kanagawa",
-        "items": []
+        "items": [
+          {
+            "title": "自動車販売店で消火剤が誤って噴射される…従業…",
+            "link": "https://news.yahoo.co.jp/articles/e734e75d9567870f198fb78e7feb867c15acfd5f",
+            "detail": "【画像】住宅用火災警報器の点検…自分でもできます【あす大災害、だとしたら？"
+          },
+          {
+            "title": "50年以上地元で愛される老舗から…",
+            "link": "https://news.yahoo.co.jp/articles/a454b4a55d90837f6db6183dda05567c99ceaee9",
+            "detail": "自宅でも作れますが、専門店や居酒屋などでこだわりのだしや、手間暇かけて仕込んだおでんは、一味違った良さが感じられますよね。"
+          },
+          {
+            "title": "“税の偏在”「お一人お一人にお金を配りまくる…",
+            "link": "https://news.yahoo.co.jp/articles/ef0875748a06f763768795e3dddac759e1cda24b",
+            "detail": "神奈川県・黒岩祐治知事の定例会見から（16日午後）記者「Q:税の偏在問題、是正を訴えて来られたわけですけども、そもそもがですね…"
+          }
+        ]
       },
       {
         "label": "全般・国内",
         "tone": "domestic",
         "items": [
           {
-            "title": "日米中首脳が貿易巡り応酬 G20",
-            "link": "https://news.yahoo.co.jp/pickup/6606329?source=rss",
-            "detail": ""
+            "title": "アスベスト労災認定 年千人超続く",
+            "link": "https://news.yahoo.co.jp/pickup/6606472?source=rss",
+            "detail": "石綿肺も合わせると計1396人。"
           },
           {
-            "title": "減税巡る外食支援策に難 識者指摘",
-            "link": "https://news.yahoo.co.jp/pickup/6606359?source=rss",
-            "detail": "2026年12月14日、食料品の消費税率を引き下げる関連法が成立した。"
+            "title": "EV車の重さに応じ税負担増 方針",
+            "link": "https://news.yahoo.co.jp/pickup/6606446?source=rss",
+            "detail": "自動車重量税の特例加算分として、最大年９４００円を上。"
           },
           {
-            "title": "福岡県議会のハワイ視察前泊時…",
-            "link": "https://www.yomiuri.co.jp/national/20261215-GYT1T00081/",
-            "detail": "「やってはいけないことだが断り切れなかっ。"
+            "title": "別の「私的訓練」の様子 密着取材",
+            "link": "https://news.yahoo.co.jp/pickup/6606441?source=rss",
+            "detail": "今月行われた訓練に記者が密着し、その様子を取材した。"
           }
         ]
       },
@@ -55,19 +71,19 @@
         "tone": "world",
         "items": [
           {
-            "title": "「トランプ色」のG20 議論の焦点",
-            "link": "https://news.yahoo.co.jp/pickup/6606360?source=rss",
-            "detail": "主要20カ国・地域首脳会議（G20サミット）が14日、米南部フロリダ州マイアミで2日間の日程で開幕した。"
+            "title": "米大統領 台湾巡り習氏に理解示す",
+            "link": "https://news.yahoo.co.jp/pickup/6606439?source=rss",
+            "detail": "介】中国国営新華社通信は１６日、米マイアミで１５日夜に行われた米中首脳会談で、。"
           },
           {
-            "title": "G20初日 異例の「フルオープン」",
-            "link": "https://news.yahoo.co.jp/pickup/6606382?source=rss",
-            "detail": "議長国を務めた米国のトランプ大統領の意向だった可能性がある。"
+            "title": "G20宣言「気候変動」に言及なし",
+            "link": "https://news.yahoo.co.jp/pickup/6606458?source=rss",
+            "detail": "米国のトランプ大統領が議長を務めた主要20カ国・地域首脳会議（G20サミット）で15日に取りまとめられた文書では…"
           },
           {
-            "title": "露とウ最大規模の捕虜交換へ 報道",
-            "link": "https://news.yahoo.co.jp/pickup/6606381?source=rss",
-            "detail": "ベラルーシ国営ベルタ通信が報じた。"
+            "title": "G20 米大統領の歓待で日中に差は",
+            "link": "https://news.yahoo.co.jp/pickup/6606435?source=rss",
+            "detail": "私邸マール・ア・ラーゴの夕食会では、いったん屋内に引き揚げた後、最後に。"
           }
         ]
       },
@@ -76,19 +92,19 @@
         "tone": "health",
         "items": [
           {
-            "title": "紀ノ国屋、クリスマスにぴったり「じっくりコト…",
-            "link": "https://news.yahoo.co.jp/articles/fd561dfe7620ce49ec0f8a64c4b8102e5afd44c0?source=rss",
-            "detail": ""
+            "title": "いびきや日中の眠気～睡眠時無呼吸症候群（順天…",
+            "link": "https://medical.jiji.com/topics/4457",
+            "detail": "睡眠中に気道が狭くなり、呼吸が浅くなる閉塞性睡眠時無呼吸症候群（ＯＳＡＳ）。"
           },
           {
-            "title": "羽田空港、「千歳空港→札幌」のJRきっぷ券売…",
-            "link": "https://news.yahoo.co.jp/articles/d1800d4967b75178659da6b059474c46896e4f22?source=rss",
-            "detail": "第1ターミナルは15番ゲート付近、第。"
+            "title": "年末の美容施術後のアフターケアは？賢く最短で…",
+            "link": "https://www.biteki.com/3102569/",
+            "detail": "美容アナリストうさよしが、美的読者の皆さんのリアルなスキンケア悩みを解決していく「うさよしの駆け込み美容寺」。"
           },
           {
-            "title": "娘の参拝姿を『何気なく撮影』⇒…",
-            "link": "https://news.yahoo.co.jp/articles/f93b42facc8225b7c5da8ef4874b5026b29099a8?source=rss",
-            "detail": "三重県の椿大神社を訪れた父親が、娘の参拝中の後ろ姿を撮影した。"
+            "title": "美容業界、「日本ビューティ振興会」設立＝コス…",
+            "link": "https://finance.yahoo.co.jp/news/detail/3198c3fbd77d42e36aa8e90108638d643e827116",
+            "detail": "化粧品大手や美容機器メーカーなどは16日、日本の美容関連産業の発展を目指す「日本ビューティ振興会」（東京）を設立した。"
           }
         ]
       }
