@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-17",
+    "heading": "12月17日（木曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高9℃／最低6℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は晴れ時々くもり",
+            "detail": "最高16℃／最低6℃、降水確率0%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/19（土））はくもり",
+            "detail": "最高12℃／最低8℃、降水確率2%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "来春の知事選挙、連合は現職・黒岩祐治氏を支援…",
+            "link": "https://news.yahoo.co.jp/articles/09e03faa846ca1773ecee94a8647778f7843c6ab",
+            "detail": "連合神奈川は１５日、来年春の神奈川県知事選について執行委員会を開き、現職の黒岩祐治氏（７２）が立候補しても支援しない方針を確認した。"
+          },
+          {
+            "title": "知事選の候補に青学大・原晋監督が浮上…",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmSlhrdzhUR2Y5Zm1YQ3dqY3Y0aVE1VTZnUGlJTklPakVDMG1RalFSNkZpMTNzUnF0ZGJxUzl6VFRqdy1KeTBBXy01VEZjTDJwd0Jqb0FsVVdHQUc3WlQ1SkZrZlN3dzhCaDBaX1JUNXR4RGhRYlo1OTItRm10QQ?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "知事選に岡村信悟氏が浮上 ＤｅＮＡ会長…",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9DZWtHYXJNaGh4VHhfd3lqdUdpWXRkanB0QW9EMHJDbDRCM05ENzRLcmVDYXZEY2N0TE5zVlFnOG9HU3VYNkFJSEVLekhXaUNUTzk4MXFrcnM3S3lZSktaRVZKNkFqckFUdU1JWkVNRE5tRHE3eFluNzA3UkFpZw?oc=5",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "私的訓練 口外で数百万円要求か",
+            "link": "https://news.yahoo.co.jp/pickup/6606496?source=rss",
+            "detail": "「私的な訓練」を巡り新たな情報です。"
+          },
+          {
+            "title": "私的訓練 報道後も内部説明一貫か",
+            "link": "https://news.yahoo.co.jp/pickup/6606501?source=rss",
+            "detail": "るよう共有していたことが15日、分かった。"
+          },
+          {
+            "title": "消防団員に「日本国籍」は必要か",
+            "link": "https://news.yahoo.co.jp/pickup/6606475?source=rss",
+            "detail": "地元の苦情はゼロだったのに、SNSでは反発が広がり、市長が反論を続けた。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "世界で341人拘束 報道の自由は",
+            "link": "https://news.yahoo.co.jp/pickup/6606497?source=rss",
+            "detail": "世界各地では今、多くのジャーナリストが拘束され、ロシアでは日本人記者の拘束が続いている。"
+          },
+          {
+            "title": "米大統領 台湾巡り習氏に理解示す",
+            "link": "https://news.yahoo.co.jp/pickup/6606439?source=rss",
+            "detail": "介】中国国営新華社通信は１６日、米マイアミで１５日夜に行われた米中首脳会談で、。"
+          },
+          {
+            "title": "G20 米大統領の「G2」演出目立つ",
+            "link": "https://news.yahoo.co.jp/pickup/6606499?source=rss",
+            "detail": "そのトランプ大統領が展開したのは、中国とロシアをメインにした外交でした。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "美容医療、市場規模はコロナ前の1.6倍…",
+            "link": "https://www.nikkei.com/prime/minutes/article/DGXZQOCD116I50R11C26A2000000",
+            "detail": "（東京・中野）によると、2025年の美容医療の市場規模は前年比2.1%増の6440。"
+          },
+          {
+            "title": "なないろ日和！【快眠クイズ…",
+            "link": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/23169_202612230959.html",
+            "detail": ""
+          },
+          {
+            "title": "相武紗季、美容の師匠は川村エミコ…",
+            "link": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE55aXBBSXA3dGtPeWxLa0tVV1ZmbmpGWUNqOHljNDFUQ3JkTnRzdUgyS0huUEZhbEcxU085ak1wOGdqaVg4VUFZRU5KNklJWEk?oc=5",
+            "detail": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-16",
     "heading": "12月16日（水曜日）",
     "sections": [
@@ -6445,117 +6556,6 @@
             "title": "自称ショートスリーパーは「悲しい人生」を送っ…",
             "link": "https://diamond.jp/articles/-/400356",
             "detail": "ノーベル賞の登竜門・ラスカー賞受賞で話題！"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-16",
-    "heading": "10月16日（金曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日はくもり",
-            "detail": "最高24℃／最低17℃、降水確率21%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は晴れ",
-            "detail": "最高23℃／最低18℃、降水確率0%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/18（日））は晴れ",
-            "detail": "最高22℃／最低14℃、降水確率0%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "「これだけで不審者扱い？」Suicaが使える…",
-            "link": "https://news.yahoo.co.jp/articles/8c570aaa8a3bc1d709376395939cd76fc1093bcf",
-            "detail": "全国の不審者情報を発信するXアカウントが7日、神奈川県相模原市で発生したという不審者情報を投稿した。"
-          },
-          {
-            "title": "（）茅ケ崎市東海岸南で下半身露出…",
-            "link": "https://topics.smt.docomo.ne.jp/article/fushinsha_joho/region/fushinsha_joho-1483488082941411515",
-            "detail": ""
-          },
-          {
-            "title": "10月15日11時半現在（tvkニュース（テ…",
-            "link": "https://news.yahoo.co.jp/articles/5158a3f5275e53e8de0f70edc83bd3ea04d627b6",
-            "detail": "神奈川県警によりますとこれまでに横浜市金沢区能見台、神奈川区三枚町、青葉区あざみ野、川崎市中原区下小田中で詐欺の電話がかかってきています。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "防衛費 米要求の3.5%明示見送りへ",
-            "link": "https://news.yahoo.co.jp/pickup/6598944?source=rss",
-            "detail": "権が同盟国に求める「3.5%」の目標の明示を見送る方向で検討していることがわ。"
-          },
-          {
-            "title": "金融所得を医療費に反映 29年8月",
-            "link": "https://news.yahoo.co.jp/pickup/6598942?source=rss",
-            "detail": "株式の配当や譲渡益などを把握し、支払い能力に応じ。"
-          },
-          {
-            "title": "木原官房長官 拉致未解決を陳謝",
-            "link": "https://news.yahoo.co.jp/pickup/6598929?source=rss",
-            "detail": "木原稔官房長官は15日の記者会見で、北朝鮮による日本人拉致被害者5人の帰国から24年が経過したことへの見解を問われ…"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "邦人記者拘束 露の狙いを識者指摘",
-            "link": "https://news.yahoo.co.jp/pickup/6598834?source=rss",
-            "detail": "ロシア当局によって日本人記者が拘束されました。"
-          },
-          {
-            "title": "米大統領 機密情報漏れ説明し不満",
-            "link": "https://news.yahoo.co.jp/pickup/6598822?source=rss",
-            "detail": "米憲法で定められた報道の自由に後ろ向。"
-          },
-          {
-            "title": "トランプ氏 銃殺刑の配信計画中止",
-            "link": "https://news.yahoo.co.jp/pickup/6598936?source=rss",
-            "detail": "共同】トランプ米大統領は15日、殺人罪などで死刑判決を受けた米軍の元少佐の男の。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "オルビス、泡美容液発想の「オルビスユー…",
-            "link": "https://netkeizai.com/articles/detail/20219",
-            "detail": "冬の乾燥でくすみやすい肌を、湯上がりのようなうるおいとツヤのある肌へ導くとしている。"
-          },
-          {
-            "title": "高齢者向け完全栄養アイス「Me…",
-            "link": "https://prtimes.jp/main/html/rd/p/000000015.000138949.html",
-            "detail": ""
-          },
-          {
-            "title": "「月収140万円」美容医療に流れる医師…",
-            "link": "https://www.nikkei.com/article/DGXZQOUA295ZT0Z20C26A6000000/",
-            "detail": "都市部を中心に求人はコロナ禍以前の6倍超に急増し、厚待遇もあって若手や地方の人材の転職が相次ぐ。"
           }
         ]
       }
