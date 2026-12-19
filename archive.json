@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-19",
+    "heading": "12月19日（土曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は晴れ時々くもり",
+            "detail": "最高12℃／最低8℃、降水確率1%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高8℃／最低2℃、降水確率100%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/21（月））は雨",
+            "detail": "最高5℃／最低2℃、降水確率100%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "で２０、２１日雪の恐れ 県西部の山地中心…",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1mZFFsaEJVaFZLdW1YdDFwVHpfWE8wR0VKSGd4UFpUb2JLNDFDX2pjekNraG90ZkxaaS1XMnRmNnhCZFE4V2I5bnJSaEQtaDJnei0zcjBGMjdRZVFubTNVck9KR2xjenM?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "関東地方、20～21日に警報級大雪の可能性…",
+            "link": "https://news.yahoo.co.jp/articles/76d345740c8d83506037b941f542f38f50c06401",
+            "detail": "気象庁は18日夕、大雪に関する関東甲信地方の気象情報を発表し、。"
+          },
+          {
+            "title": "横浜など東部でも積雪おそれ…",
+            "link": "https://www.fukuishimbun.co.jp/articles/-/2775510",
+            "detail": "関東地方整備局などは大雪時の外出自粛を呼びかけており、神奈川県内の地域別の予想降雪量や交通面での注意点をまとめた。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "新たな安保3文書 政府が閣議決定",
+            "link": "https://news.yahoo.co.jp/pickup/6606707?source=rss",
+            "detail": "非核三原則を堅持する方針を示した他、原子力潜水艦の導入について来年度中をめどに結論を得ると明記しました。"
+          },
+          {
+            "title": "原潜導入 総合的に検討と官房長官",
+            "link": "https://news.yahoo.co.jp/pickup/6606724?source=rss",
+            "detail": "木原稔官房長官は18日、原子力潜水艦の導入検討に関する談話を発表した。"
+          },
+          {
+            "title": "介護報酬 実質5%台に引き上げへ",
+            "link": "https://news.yahoo.co.jp/pickup/6606764?source=rss",
+            "detail": "物価高騰や職員の賃上げに対応できるようにす。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "国連次期事務総長の年内選出断念",
+            "link": "https://news.yahoo.co.jp/pickup/6606755?source=rss",
+            "detail": "【ニューヨーク時事】国連安保理は年内の次期総長選出を断念し、21日にも代行者の選出手続きに入る。"
+          },
+          {
+            "title": "米当局者 安保3文書巡り「支持」",
+            "link": "https://news.yahoo.co.jp/pickup/6606763?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "中国がけん制 新安保3文書巡り",
+            "link": "https://news.yahoo.co.jp/pickup/6606739?source=rss",
+            "detail": "日本政府は新しい安全保障関連の3文書を閣議決定しました。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "知財で美容に効く新商品…",
+            "link": "https://www.tokyo-np.co.jp/article/535918",
+            "detail": "川崎大師表参道の創業80年の老舗和菓子店「みかど冨士原商店」が21日から、。"
+          },
+          {
+            "title": "令和8年札幌市健康・ 栄養調査を実施します",
+            "link": "https://www.city.sapporo.jp/s041/230299.html",
+            "detail": ""
+          },
+          {
+            "title": "「抗酸化だけでなく…",
+            "link": "https://i-voce.jp/feed/5322088/",
+            "detail": "原作の連載開始30周年を記念して、新たに実写ドラマ化された『花ざかりの君たちへ』。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-18",
     "heading": "12月18日（金曜日）",
     "sections": [
@@ -6461,101 +6572,6 @@
             "title": "Z世代に広がる睡眠キャンセル界隈…",
             "link": "https://forbesjapan.com/articles/detail/106353",
             "detail": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-18",
-    "heading": "10月18日（日曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は晴れ",
-            "detail": "最高22℃／最低13℃、降水確率2%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は霧雨",
-            "detail": "最高25℃／最低18℃、降水確率29%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/24（土））は雨",
-            "detail": "最高23℃／最低17℃、降水確率55%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": []
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "新たな教科書は「紙中心」素案",
-            "link": "https://news.yahoo.co.jp/pickup/6599189?source=rss",
-            "detail": "２０３０年度以降に小中高で導入されるデジタル教科書のあり方を示す文部科学省の「大臣指針」素案が１７日、判明した。"
-          },
-          {
-            "title": "墜落の無人機胴体一部か 空自回収",
-            "link": "https://news.yahoo.co.jp/pickup/6599163?source=rss",
-            "detail": "大型の無人偵察機「グローバルホーク」1機が墜落した事故で、航空自衛隊はきょう（17日）、機体の胴体の一部と思われる物体を回収したと発表しました。"
-          },
-          {
-            "title": "「簗前農相の圧力」の検証 困難に",
-            "link": "https://news.yahoo.co.jp/pickup/6599160?source=rss",
-            "detail": "簗氏の問い合わせに対応した国土交通省が照会記録を残していないとしているためだ。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "米大統領 対露制裁関税適用を免除",
-            "link": "https://news.yahoo.co.jp/pickup/6599098?source=rss",
-            "detail": "する主要国に課す100％の関税の適用を免除する大統領令に署名した。"
-          },
-          {
-            "title": "中国車 ノルウェー軍情報を記録",
-            "link": "https://news.yahoo.co.jp/pickup/6599145?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "ロシア 最激戦地「制圧」と主張",
-            "link": "https://news.yahoo.co.jp/pickup/6599083?source=rss",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "BMWは2027年3月…",
-            "link": "https://news.yahoo.co.jp/articles/757205c20c8297ed415eafdc9da2e3524a4dbb23?source=rss",
-            "detail": "発売当初は2つの4WDモデルがラインナップされ、その後まもなく、最大612馬力を誇る最上位。"
-          },
-          {
-            "title": "「スマホ、本、財布は余裕で入る」…",
-            "link": "https://news.yahoo.co.jp/articles/cbf4feda23e6926b6c5c7047a4e3fd00ac54c189?source=rss",
-            "detail": "年齢や性別を問わず使えるシンプルなバッグは、普段のコーディネートに取り入れやすく、長く愛用しやすいのが魅力。"
-          },
-          {
-            "title": "「3つのファスナーで分けて収納」郵便局限定ス…",
-            "link": "https://news.yahoo.co.jp/articles/46a99ef87c70fd73a030166555d8dba6dc1b1a32?source=rss",
-            "detail": "すっかり秋めいてきて、寒い地域ではすでに紅葉狩りのシーズンが到来しているところもありますね。"
           }
         ]
       }
