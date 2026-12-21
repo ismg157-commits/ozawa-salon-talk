@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-21",
+    "heading": "12月21日（月曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高4℃／最低2℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は快晴",
+            "detail": "最高10℃／最低1℃、降水確率4%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/26（土））は霧雨",
+            "detail": "最高12℃／最低2℃、降水確率57%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "のスーパーやまか、店舗急減 湘南中心に運営…",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15Zk5hZktKd2RXLUlPTl8xQnlua0t5Mk5haVNaSjJWekhSRVJXTk12RFBma2czVVR5anM5S2pRUFBXZEp2eUZaU0JoU2JjRTRQbXdjdGV2bTdLSndTYnh4aFNJWG9VVTFs?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "大雪予想、の高速道路や国道で通行止めの可能性…",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE0yOGNzUS1UeTlXR21JWjJQbGo5dl9CMHl4LTY5ajZJdGc2MFY0SlFhZ3pmdW1GOXZCVFVyc0RCWFJCeTVGZmZ2VE13cThPZnpwZndpa3Q2Ymx3RWdfWWxjVEVwNHRJNmc?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "西部の山地で5センチの降雪予想…",
+            "link": "https://www.fukuishimbun.co.jp/articles/-/2777498",
+            "detail": "気象庁の観測データによると、横浜市中区では21日午前5時までの24時間降雪量は0センチだった。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "関東で積雪 21日朝は路面凍結注意",
+            "link": "https://news.yahoo.co.jp/pickup/6607008?source=rss",
+            "detail": "東京都心では昨日20日(日)に初雪を観測しました。"
+          },
+          {
+            "title": "雪予想の関東 現地からのSNS投稿",
+            "link": "https://news.yahoo.co.jp/pickup/6606989?source=rss",
+            "detail": "「リアルタイム検索」では、「関東地方の大雪」を巡るXの投稿をまとめて表示しています。"
+          },
+          {
+            "title": "消費税減税「評価せず」50% 読売",
+            "link": "https://news.yahoo.co.jp/pickup/6606995?source=rss",
+            "detail": "読売新聞社は１８～２０日、全国世論調査を実施した。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "安保3文書改定 米が「補足声明」",
+            "link": "https://news.yahoo.co.jp/pickup/6606980?source=rss",
+            "detail": "米国防総省の当局者は19日、日本の安全保障関連3文書の改定に対する「補足の声明」として…"
+          },
+          {
+            "title": "中国主導のAI協力機構 運用を開始",
+            "link": "https://news.yahoo.co.jp/pickup/6606962?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "バンス氏にやじ 保守層支持揺らぎ",
+            "link": "https://news.yahoo.co.jp/pickup/6606992?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "「美容と健康は先手必勝」美容家・神崎恵さんの…",
+            "link": "https://www.tbsradio.jp/articles/114945/",
+            "detail": "スーさんが、『週刊文春WOMAN』の連載「闘いの庭」。"
+          },
+          {
+            "title": "「果物は甘いから太る」は誤解だった？…",
+            "link": "https://kindaipicks.com/article/003490",
+            "detail": "厚生労働省や農林水産省は1日200g以上の果物摂取を推奨していますが、実際の現代人の平均摂取量はその半分にも届いていません。"
+          },
+          {
+            "title": "韓国から「格安マンジャロ」求め九州へ…",
+            "link": "https://www.nikkei.com/article/DGXZQOJC1156O0R11C26A2000000/",
+            "detail": "旅費を含めても自国より割安に入手できるためだ。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-20",
     "heading": "12月20日（日曜日）",
     "sections": [
@@ -6460,117 +6571,6 @@
           {
             "title": "6時間睡眠が2週間続くと「2日徹夜と同じくら…",
             "link": "https://www.nbs-tv.co.jp/news/articles/?cid=30604",
-            "detail": ""
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-20",
-    "heading": "10月20日（火曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は雨",
-            "detail": "最高25℃／最低19℃、降水確率65%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は霧雨",
-            "detail": "最高27℃／最低19℃、降水確率24%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/24（土））は雨",
-            "detail": "最高19℃／最低15℃、降水確率92%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "バスと乗用車など4台事故 14人搬送…",
-            "link": "https://news.tv-asahi.co.jp/news_society/articles/000541222.html",
-            "detail": "19日午前9時ごろ、藤沢市本町の交差点で「タクシーとバスの交通事故」と。"
-          },
-          {
-            "title": "秦野の弘法山公園付近でクマ目撃…",
-            "link": "https://news.yahoo.co.jp/articles/cdb90563d158da69eacf7499deab6e3e85fe9ba5",
-            "detail": "ただ、禁止区域に立ち入る人物も確認されており、市は注意を呼びかけている。"
-          },
-          {
-            "title": "弘法山公園のクマ出没続く…",
-            "link": "https://news.yahoo.co.jp/articles/c185d3d4bf26dab32dbe2862f1657e4139721954",
-            "detail": "展望台がある権現山山頂付近の立ち入り禁止区域内に入らないよ。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "台風30号が猛烈な勢力に 進路は",
-            "link": "https://news.yahoo.co.jp/pickup/6599370?source=rss",
-            "detail": "明日20日(火)から21日(水)にかけて、中心気圧910hPaまで発達する予想です。"
-          },
-          {
-            "title": "上皇后さま92歳に 穏やかな日々",
-            "link": "https://news.yahoo.co.jp/pickup/6599423?source=rss",
-            "detail": "宮内庁はきょう（20日）、上皇ご夫妻がお住まいの仙洞御所内にある談話室で和やかに会話される写真などを公開しました（今月6日撮影）。"
-          },
-          {
-            "title": "海自の中東派遣 1年間延長の方針",
-            "link": "https://news.yahoo.co.jp/pickup/6599376?source=rss",
-            "detail": "海賊事案が増加傾向にあることや、中東情勢の緊迫化を踏まえ、日本関係船舶の安全確保に向。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "トランプ氏 米露中会談に前向き",
-            "link": "https://news.yahoo.co.jp/pickup/6599417?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "ウ軍 ドローンで空から負傷兵救出",
-            "link": "https://news.yahoo.co.jp/pickup/6599410?source=rss",
-            "detail": "こうした救出方法は、「世界初」だとしています。"
-          },
-          {
-            "title": "仏で抗議デモ 欧州各地に広がり",
-            "link": "https://news.yahoo.co.jp/pickup/6599367?source=rss",
-            "detail": "一部が暴徒化し、市庁舎へ放火するなど混乱が広がっている。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "美容手当に年20万円・社食3食無料…",
-            "link": "https://www.nikkei.com/article/DGXZQOUA054S20V00C26A8000000/",
-            "detail": "「LINEマンガ」を運営するLINE Digital Frontier（ライン・デジタル・フロンティア…"
-          },
-          {
-            "title": "Genrêver…",
-            "link": "https://prtimes.jp/main/html/rd/p/000000047.000127077.html",
-            "detail": ""
-          },
-          {
-            "title": "Z世代に広がる睡眠キャンセル界隈…",
-            "link": "https://forbesjapan.com/articles/detail/106353",
             "detail": ""
           }
         ]
