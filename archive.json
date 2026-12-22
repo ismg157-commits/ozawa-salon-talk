@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-22",
+    "heading": "12月22日（火曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は晴れ",
+            "detail": "最高11℃／最低2℃、降水確率0%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日はくもり",
+            "detail": "最高12℃／最低4℃、降水確率21%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/26（土））は雪",
+            "detail": "最高10℃／最低1℃、降水確率67%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "で路面凍結の影響とみられる事故相次ぐ",
+            "link": "https://news.yahoo.co.jp/articles/a703b5fbdb097dc0c32599a0fe52bba331a3264d",
+            "detail": ""
+          },
+          {
+            "title": "のスーパーやまか、店舗急減 湘南中心に運営…",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE15Zk5hZktKd2RXLUlPTl8xQnlua0t5Mk5haVNaSjJWekhSRVJXTk12RFBma2czVVR5anM5S2pRUFBXZEp2eUZaU0JoU2JjRTRQbXdjdGV2bTdLSndTYnh4aFNJWG9VVTFs?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "大和市長 複数のパワハラ認定…",
+            "link": "https://news.ntv.co.jp/category/society/4a4501f660e64ee9aa1ba5b0191d2dea",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "防衛相 隊員遺族と2回目の面会",
+            "link": "https://news.yahoo.co.jp/pickup/6607150?source=rss",
+            "detail": "“私的な訓練”に参加した25歳の男性自衛官が死亡した事件で、小泉防衛大臣は、けさ（22日）の会見で、きのう（21日）…"
+          },
+          {
+            "title": "防衛相への報告メール 内容判明",
+            "link": "https://news.yahoo.co.jp/pickup/6607097?source=rss",
+            "detail": "いわゆる「私的訓練」で陸上自衛隊員が死亡した事件をめぐり、3回にわたる小泉防衛相側へのメールでの報告の内容が関係者への取材でわかりました。"
+          },
+          {
+            "title": "全ての地上波番組同時配信 方針案",
+            "link": "https://news.yahoo.co.jp/pickup/6607154?source=rss",
+            "detail": "総務省の有識者会議「放送政策委員会」が12月22日午前に始まり、事務局が、テレビ放送のあり方に関する報告書案の骨子を公表した。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "ゼレンスキー大統領に政治的脅威",
+            "link": "https://news.yahoo.co.jp/pickup/6607129?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "安保理 暫定総長に事務次長推薦",
+            "link": "https://news.yahoo.co.jp/pickup/6607132?source=rss",
+            "detail": "国連安全保障理事会は21日、今月末で任期満了となる国連のグテレス事務総長の後任として…"
+          },
+          {
+            "title": "米の移民「流出超過」懸念の声",
+            "link": "https://news.yahoo.co.jp/pickup/6607016?source=rss",
+            "detail": "政権は移民対策の成果として歓迎しているものの、移民は人口増加を支えてき。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "年末年始に睡眠の変化があった女性…",
+            "link": "https://digitalpr.jp/r/151395",
+            "detail": "して全国40～70代女性400人に「睡眠と美容に関する意識調査」を実施。"
+          },
+          {
+            "title": "ＴＯＫＹＯ美容男子～アカ抜けビフォーアフター…",
+            "link": "https://www.tv-tokyo.co.jp/broad_bstvtokyo/program/detail/202612/29469_202612290600.html",
+            "detail": ""
+          },
+          {
+            "title": "ALL￥2,000台までの実力派プチプラコス…",
+            "link": "https://www.elle.com/jp/beauty/makeup-skincare/a74126252/bestcosme-under2000-vol1-2612/",
+            "detail": "でリピートする“U-2,000円”の名品プチプラコスメとは？"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-21",
     "heading": "12月21日（月曜日）",
     "sections": [
@@ -6461,117 +6572,6 @@
             "title": "美容賢者が「これぞ“大人肌のヒーローファンデ…",
             "link": "https://precious.jp/articles/-/63314",
             "detail": "雑誌「Precious」連載「賢者のコスメ」11月号では、【潤うのに崩れない！"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-21",
-    "heading": "10月21日（水曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日はくもり",
-            "detail": "最高27℃／最低19℃、降水確率22%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は晴れ時々くもり",
-            "detail": "最高24℃／最低16℃、降水確率4%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/24（土））は雨",
-            "detail": "最高18℃／最低17℃、降水確率95%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "生涯学習施設の整備めぐり現職・新顔が一騎打ち…",
-            "link": "https://news.yahoo.co.jp/articles/602e231a52a0157e46d3cf050d9056e7f7cba58a",
-            "detail": "神奈川県中井町の町長選が20日告示され、現職の戸村裕司氏（58）と新顔で前町議の関野達夫氏（66）が、共に無所属で立候補を届け出た。"
-          },
-          {
-            "title": "藤沢14人死傷事故…",
-            "link": "https://news.web.nhk/newsweb/na/nd-20261020de62515",
-            "detail": "【NHK】19日、神奈川県藤沢市で乗用車が観光バスなどに次々と衝。"
-          },
-          {
-            "title": "福岡・鹿児島で県警職員の個人情報流出か…",
-            "link": "https://news.yahoo.co.jp/articles/9cb5b7cf595605ccbc2c67ff705b54ff4a0df89e",
-            "detail": "自治体向けの防災アプリなどを手がける「アルカディア」（大阪府）のサービスが不正アクセスを受けた問題を受け…"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "大阪・名古屋・東京 30℃以上予想",
-            "link": "https://news.yahoo.co.jp/pickup/6599539?source=rss",
-            "detail": "今日21日は暖かい南よりの風で気温が上がるでしょう。"
-          },
-          {
-            "title": "高市政権1年 高支持率維持の背景",
-            "link": "https://news.yahoo.co.jp/pickup/6599527?source=rss",
-            "detail": "10月21日で、就任から1年を迎える高市総理。"
-          },
-          {
-            "title": "22府県の警察 個人情報流出の恐れ",
-            "link": "https://news.yahoo.co.jp/pickup/6599535?source=rss",
-            "detail": "不正アクセスにより、全国の警察官らの個人情報12万5000件が流出した恐れがあることが分かりました。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "露の道新記者拘束 米国務省が非難",
-            "link": "https://news.yahoo.co.jp/pickup/6599468?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "トランプ氏支持率31% ロイター",
-            "link": "https://news.yahoo.co.jp/pickup/6599430?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "トランプ氏 米露中会談に前向き",
-            "link": "https://news.yahoo.co.jp/pickup/6599417?source=rss",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "健康寿命延伸推進イベントに参加しました…",
-            "link": "https://www.beppu-u.ac.jp/8584/",
-            "detail": "別府大学・別府大学短期大学部の公式サイトです。"
-          },
-          {
-            "title": "美容手当に年20万円・社食3食無料…",
-            "link": "https://www.nikkei.com/article/DGXZQOUA054S20V00C26A8000000/",
-            "detail": "「LINEマンガ」を運営するLINE Digital Frontier（ライン・デジタル・フロンティア…"
-          },
-          {
-            "title": "6時間睡眠が2週間続くと「2日徹夜と同じくら…",
-            "link": "https://www.nbs-tv.co.jp/news/articles/?cid=30604",
-            "detail": ""
           }
         ]
       }
