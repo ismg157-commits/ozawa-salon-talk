@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-24",
+    "heading": "12月24日（木曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高14℃／最低6℃、降水確率100%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高9℃／最低5℃、降水確率100%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（12/26（土））は霧雨",
+            "detail": "最高8℃／最低2℃、降水確率78%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "大和市長が複数のパワハラ…",
+            "link": "https://news.yahoo.co.jp/articles/b74740ef167892f0c53aea73fac0837cebb0314e",
+            "detail": "神奈川県大和市は市長による複数のパワハラが認定されたと発表しました。"
+          },
+          {
+            "title": "本町山中有料道路で事故 全線で通行止め",
+            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBKNlJqNG9sam1QT0ppNlNlXzBDYllINy1IN01mVEFJU3ozdGt0S1BTbFdDZDJCd28yNHRERjBTZ01VS0tMc3VQOGh4LXpkbDMxZ01iT01RQ2YzNEU3c1Y0X3MxNXZITUFiYTN3ZUVR?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "知事選、ＤｅＮＡ会長・岡村氏が出馬に意欲…",
+            "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1qYUZkMWRyVk5SRnVXUVNWd3RVQ0RudWNUQVZtRTJhWDNQVzVKLU94aHUzc295a3hpZTVNMHRqR1FvclpuRHl6SUtmWTdIbFAxUDQ5TUJlbFhiS2ZrUmRtMXVaWVMwYTJUQ1pSd01sbF9PN3o1U0dZcmVzQ2tkUQ?oc=5",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "衆院定数削減 野党の懸念置き去り",
+            "link": "https://news.yahoo.co.jp/pickup/6607403?source=rss",
+            "detail": "衆院比例代表定数31削減法は23日、共同提出した自民、日本維新の会、国民民主3党の賛成多数で成立した。"
+          },
+          {
+            "title": "定数削減法案 参院で可決し成立",
+            "link": "https://news.yahoo.co.jp/pickup/6607363?source=rss",
+            "detail": "さきほど参議院本会議で、衆議院の比例代表の定数を「31議席」削減することなどを盛り込んだ法案の採決がおこなわれ…"
+          },
+          {
+            "title": "立憲 羽田氏ら5議員を除籍処分",
+            "link": "https://news.yahoo.co.jp/pickup/6607343?source=rss",
+            "detail": "立憲民主党は23日の常任幹事会で、羽田次郎氏ら参院議員5人が提出した離党届を受理せず、いずれも除籍（除名）とする処分を決めた。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "米中 貿易休戦6カ月延長で合意",
+            "link": "https://news.yahoo.co.jp/pickup/6607385?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "トランプ氏 イーストウッド氏追悼",
+            "link": "https://news.yahoo.co.jp/pickup/6607402?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "国連総会 暫定事務総長を任命",
+            "link": "https://news.yahoo.co.jp/pickup/6607389?source=rss",
+            "detail": "年末で退任するグテーレス氏の次の事務総長が決まっておらず、当面の後任として国連の運営を担う。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "第3回府民講座 「フィールド栄養学――ヒマラ…",
+            "link": "https://www.osaka-u.ac.jp/ja/event/2027/01/11655",
+            "detail": "本講座では食べること、そして食を取りまく環境やコミュニティが健康長寿に与える影響について考えます。"
+          },
+          {
+            "title": "「65歳からの栄養改善教室」の開催について",
+            "link": "https://www.city.kyoto.lg.jp/ukyo/page/0000359026.html",
+            "detail": ""
+          },
+          {
+            "title": "味の素の「プロテインスープ」が累計600万食…",
+            "link": "https://www.projectdesign.jp/articles/news/91bd8f34-81e0-4aab-ac85-6ea7580ea454",
+            "detail": "（※本記事は「食品新聞」に2026年12月4日付で掲載された記事を…"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-23",
     "heading": "12月23日（水曜日）",
     "sections": [
@@ -6461,117 +6572,6 @@
             "title": "睡眠不足、2泊3日18万円の合宿で改善…",
             "link": "https://www.nikkei.com/article/DGXZQOUC161360W6A011C2000000/",
             "detail": "企業や自治体による睡眠関連事業への参入を、コンサルティングや事業者間のマッチングを通じて支援する。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-23",
-    "heading": "10月23日（金曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日はくもり",
-            "detail": "最高19℃／最低14℃、降水確率1%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は雨",
-            "detail": "最高17℃／最低15℃、降水確率96%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/25（日））は雨",
-            "detail": "最高20℃／最低16℃、降水確率53%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "黒澤フィルムスタジオの倉庫とみられる建物で火…",
-            "link": "https://news.yahoo.co.jp/articles/a02708c1db12a5c10f697273ce94028921b6ef8c",
-            "detail": "【画像】住宅火災“コンロ最多”どう注意？"
-          },
-          {
-            "title": "失効免許証を捜査流用 県警",
-            "link": "https://news.yahoo.co.jp/pickup/6599671",
-            "detail": "警察庁は22日、免許行政のために保有した情報の目的外利用にあたり、。"
-          },
-          {
-            "title": "県警、古い免許証を不正流用…",
-            "link": "https://www.nikkei.com/article/DGXZQOUD216KS0R21C26A0000000/",
-            "detail": "警察庁は県警に実態解明を指示し、他の都道府県警で同様の事例がないか全国調査を始めた。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "台風30号が先島諸島接近へ 警戒を",
-            "link": "https://news.yahoo.co.jp/pickup/6599757?source=rss",
-            "detail": "石垣島や宮古島など先島諸島では猛烈な風が吹き、海上では猛烈なしけとなる見込みです。"
-          },
-          {
-            "title": "発足1年の高市政権 麻生氏が評価",
-            "link": "https://news.yahoo.co.jp/pickup/6599724?source=rss",
-            "detail": "自民党の麻生太郎副総裁は22日、自身が率いる麻生派会合で、発足から1年を迎えた高市早苗政権に関し「この1年…"
-          },
-          {
-            "title": "PHP問題 政府機関の被害報告なし",
-            "link": "https://news.yahoo.co.jp/pickup/6599683?source=rss",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "初の核最終処分場の操業決定 北欧",
-            "link": "https://news.yahoo.co.jp/pickup/6599748?source=rss",
-            "detail": "【ロンドン共同】フィンランド政府は22日、原発から出る高レベル放射性廃棄物（核のごみ）を処分するため同国で整備が進む最終処分場「オンカロ」…"
-          },
-          {
-            "title": "米大統領 レブロン「無礼」と批判",
-            "link": "https://news.yahoo.co.jp/pickup/6599769?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "米 サウジの大使館員らに退避命令",
-            "link": "https://news.yahoo.co.jp/pickup/6599688?source=rss",
-            "detail": "イエメンの親イラン武装組織フーシ派がサウ。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "美容・ダイエット目的で「マンジャロ」使用…",
-            "link": "https://www.jiji.com/jc/article?k=2026102200685&g=soc",
-            "detail": "厚生労働省はホームページで健康被害につながる恐れがあると注意を呼び掛けており、専門医は「安易に手を出すべきではない」と強調した。"
-          },
-          {
-            "title": "「ReFa」のMTG、1年で株価2倍…",
-            "link": "https://www.nikkei.com/prime/veritas/article/DGXZQOUB221RU0S6A021C2000000",
-            "detail": "主力のリファブランドで多様な商品を展開して売り上げを伸ばしているほか、昨年発売したリカバリーウエア「ReD（レッド）」も販売が好調だ。"
-          },
-          {
-            "title": "茅ヶ崎市役所で睡眠の健康講座開催…",
-            "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5ub3FVX25YRzBrMlNyWGZpYXRSSjMtZzBGWUJnYm83SmtYdkcyVDVEMnM1ajZFcmZINEtST1A1aXZzY2pmRXNZV0lsVXJSb2xvalEzSUNPenFuYnAwaDFJMFpnNEMzandtNnFVYVh3?oc=5",
-            "detail": ""
           }
         ]
       }
