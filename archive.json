@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-27",
+    "heading": "12月27日（日曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は快晴",
+            "detail": "最高9℃／最低0℃、降水確率6%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は快晴",
+            "detail": "最高11℃／最低2℃、降水確率0%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（1/2（土））は晴れ",
+            "detail": "最高9℃／最低-1℃、降水確率2%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "選抜第2戦は横浜の150キロ左腕が先発…",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1QX0VaVEd6RnF1MmM2dVBHZ1VseFNiUzBteS1VUEx6eVhyaHpnRGJ5ellvOXU2bFpNYmt4TjFHU25BWG9ha09qX1ZJc09DS0xZenc?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "挑む勢 国学院大・辻原輝…",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1FV1lKY0FTTDhfenFZVmtLYXA2MWNweW53ekZSUkhQWFZEUXpuZUZiWU1RZ1J3dU5MdVZ4dzZMMjkzdlBHSTc0YmJFd2t5blVvRFVKVTRBLU8wRDhGdWdfQjFGTm0wZm8?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "スガキヤ、で新たに２店舗出店へ…",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1iZDlya3RYUTlXSFV5akFNaC1SNkRFTTJUVG5pY2FTNVVtYVRRUENMR3RjUmQ5UDA1cjRwMVVDREo5eUkxRDNVY1Z0LVR2RmlfNkVBWC1abTVLLVdTMmx6am5UbnNQVExO?oc=5",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "日本海側中心に雪 車立ち往生警戒",
+            "link": "https://news.yahoo.co.jp/pickup/6607746?source=rss",
+            "detail": "27日(日)も冬型の気圧配置で、この冬一番の寒気が流れ込んでいます。"
+          },
+          {
+            "title": "出生率の目標値 13県が取り下げ",
+            "link": "https://news.yahoo.co.jp/pickup/6607741?source=rss",
+            "detail": "読売新聞が４７都道府県を対象に今月行った調査では、出生率に関する目標を掲げていた３８道府県のうち、３割強の１。"
+          },
+          {
+            "title": "特別防衛監察 協力ためらう自衛官",
+            "link": "https://news.yahoo.co.jp/pickup/6607754?source=rss",
+            "detail": "小泉大臣の対応や情報伝達を巡る問題が次々と明らかになっています。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "露が大規模攻撃準備か ウ側が警告",
+            "link": "https://news.yahoo.co.jp/pickup/6607753?source=rss",
+            "detail": "ウクライナのミゼレンスキー大統領はロシアが年末年始に予定されている次の停戦期間を前に、大規模な攻撃を実施する可能性があると警告しました。"
+          },
+          {
+            "title": "「大国復活」程遠く ロシアの現状",
+            "link": "https://news.yahoo.co.jp/pickup/6607631?source=rss",
+            "detail": "１９９１年のソ連崩壊から２５日で３５年がたった。"
+          },
+          {
+            "title": "米5割「中国国力は対等以上」調査",
+            "link": "https://news.yahoo.co.jp/pickup/6607708?source=rss",
+            "detail": "そう考える米国人が5割に上るとの調査結果が明らかになった。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "赤リンゴ、青リンゴ、黄リンゴ…",
+            "link": "https://weathernews.jp/news/202612/230211/",
+            "detail": "果皮の色の違いが生じる理由や、色によって栄養成分にも違いがあるのか専門家に伺いました。"
+          },
+          {
+            "title": "2026年の疲れをリセット…",
+            "link": "https://madamefigaro.jp/beauty/261227-feel-good-retreat/",
+            "detail": "心も身体も健やかに整える“フィールグッドビューティ”。"
+          },
+          {
+            "title": "あったか「耳専用パッド」が深く良質な睡眠をお…",
+            "link": "https://www.biteki.com/3110226/",
+            "detail": "優しいラベンダーの香りとほんのりした暖かさで、心も体も脳もゆったりリラックス♪ 『美的』2月号の付録で試してみて！"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-26",
     "heading": "12月26日（土曜日）",
     "sections": [
@@ -6461,117 +6572,6 @@
             "title": "PDRN、NMDとは一体何？",
             "link": "https://i-voce.jp/feed/5223932/",
             "detail": "インスタグラムで爆発的な人気を誇る、クリエイター・パントビスコ。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-26",
-    "heading": "10月26日（月曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は雨",
-            "detail": "最高20℃／最低15℃、降水確率100%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は強い雨",
-            "detail": "最高23℃／最低15℃、降水確率94%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/31（土））はくもり",
-            "detail": "最高22℃／最低11℃、降水確率27%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "内、２５日夕方から激しい雨の恐れ…",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE4yOG1aRjlaX21MaHhsTTlGTUFFSkVraEh4Z3ppTlZJOXEybVd2NlhteG5UYWxXeW1VTFBBckMwYUQzTmdrcUFYdlBqcXVjT3VSNnpCV0pjSHpzY2tIX2h1VElyNHctUU0?oc=5",
-            "detail": ""
-          },
-          {
-            "title": "内、２６日から２７日に激しい雨の恐れ 浸水…",
-            "link": "https://news.yahoo.co.jp/articles/117454f94200bf6de7fb46b6f79b85660af1dd78",
-            "detail": "横浜地方気象台は２４日、大雨に関する気象解説情報を発表した。"
-          },
-          {
-            "title": "はきょう夕方から激しい雨…",
-            "link": "https://www.fukuishimbun.co.jp/articles/-/2730723",
-            "detail": "いつ雨が強まり、どの程度の降水量が予想されているのか、横浜地方気象台の最新情報をまとめた。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "チャイルドシートの義務拡大 検討",
-            "link": "https://news.yahoo.co.jp/pickup/6600127?source=rss",
-            "detail": "道路交通法で６歳未満の「幼児」としている着用義務の範囲を広げ、。"
-          },
-          {
-            "title": "不正アクセス 官邸主導で対策急ぐ",
-            "link": "https://news.yahoo.co.jp/pickup/6600103?source=rss",
-            "detail": "企業活動や国民生活への影響が拡大しかねないた。"
-          },
-          {
-            "title": "衆院議席減案 国民民主の賛否焦点",
-            "link": "https://news.yahoo.co.jp/pickup/6600059?source=rss",
-            "detail": "自民、日本維新の会の与党は参院で過半数に届かず、国民民主の動向が法案成立の鍵を握る。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "オバマ氏 トランプ政権を痛烈批判",
-            "link": "https://news.yahoo.co.jp/pickup/6600025?source=rss",
-            "detail": "【AFP＝時事】バラク・オバマ米元大統領（65）は24日…"
-          },
-          {
-            "title": "フランス全土でデモ再び 厳戒態勢",
-            "link": "https://news.yahoo.co.jp/pickup/6600002?source=rss",
-            "detail": "17日のデモには事前予測を上回る計55万人（内務省発表）が参加し、一部で暴動や略奪も発生したことから、当局は全国。"
-          },
-          {
-            "title": "ブラジル大統領選の決選 接戦予想",
-            "link": "https://news.yahoo.co.jp/pickup/6600005?source=rss",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "世界が認める、日本の美容の価値とは…",
-            "link": "https://www.fujingaho.jp/lifestyle/beauty-health/a74151973/jbeauty-value-261025/",
-            "detail": "これまで数々の名品を生み出してきた「資生堂」「センサイ」「アルビオン」とともに、日本が誇る化粧品の真価を繙きます。"
-          },
-          {
-            "title": "睡眠不足、2泊3日18万円の合宿で改善…",
-            "link": "https://www.nikkei.com/article/DGXZQOUC161360W6A011C2000000/",
-            "detail": "企業や自治体による睡眠関連事業への参入を、コンサルティングや事業者間のマッチングを通じて支援する。"
-          },
-          {
-            "title": "2024年パリ五輪における日本人エリートアス…",
-            "link": "https://sndj-web.jp/news/004219.php",
-            "detail": "全体で9割以上のアスリートが利用していたこと、栄養サポートを受けたことのあるアスリートの利用率が有意に高いこと、。"
           }
         ]
       }
