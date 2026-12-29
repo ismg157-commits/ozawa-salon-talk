@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-29",
+    "heading": "12月29日（火曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は快晴",
+            "detail": "最高13℃／最低4℃、降水確率0%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は晴れ時々くもり",
+            "detail": "最高10℃／最低4℃、降水確率0%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（1/2（土））は快晴",
+            "detail": "最高8℃／最低0℃、降水確率2%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "選抜第3戦は平塚学園の右サイドが先発…",
+            "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9KNVNJN1N1ajZRemo4bHRlQjd2MlRXUVJTbG9XRC1fb0hXZVdSd2VQa1JFRmdINjdhZ2N2TEJ3b09kUUR5eV9IeHVUX0NMLWRDblE?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "から「越境」か、静岡・熱海市でニホンザルの被…",
+            "link": "https://www.yomiuri.co.jp/national/20261227-GYT1T00211/",
+            "detail": "農作物を食い散らかしたり、住民らへの威嚇を繰り返したりする被害が頻発しているといい…"
+          },
+          {
+            "title": "で住みやすい街はどこか？…",
+            "link": "https://news.yahoo.co.jp/articles/8588fdec045c7452278009a2cf3ab9bb15ddd0fa",
+            "detail": "横浜・川崎が上位を固めるなか、ライフスタイル別では逗子市や伊勢原市が存在感を示した。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "キューバ邦人約40人 全員安全確認",
+            "link": "https://news.yahoo.co.jp/pickup/6608020?source=rss",
+            "detail": "茂木外相は日本時間29日、キューバで在留届などが出され現地に滞在している。"
+          },
+          {
+            "title": "元日から寒波襲来 厳しい寒さ続く",
+            "link": "https://news.yahoo.co.jp/pickup/6608016?source=rss",
+            "detail": "ヒートショックや水道の凍結にご注意ください。"
+          },
+          {
+            "title": "防衛相 Xで訓示投稿「深く反省」",
+            "link": "https://news.yahoo.co.jp/pickup/6608002?source=rss",
+            "detail": "陸上自衛隊の3等陸尉が私的「訓練」で死亡した事件に関し「私自身、もっと積極的に情報を得るべき。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "米のキューバ攻撃 夜間の奇襲作戦",
+            "link": "https://news.yahoo.co.jp/pickup/6608028?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "国際法違反との批判 米大統領反発",
+            "link": "https://news.yahoo.co.jp/pickup/6608017?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "キューバ大統領 威圧下の対話拒否",
+            "link": "https://news.yahoo.co.jp/pickup/6607998?source=rss",
+            "detail": "は２８日、米軍による首都ハバナの軍事施設への爆撃を‌受け。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "オルソスリープアカデミー…",
+            "link": "https://newscast.jp/smart/news/8546751",
+            "detail": "ニュースをメディアだけではなくSNSで拡散。"
+          },
+          {
+            "title": "“ルックスマキシング“ブームはどこまで行く？…",
+            "link": "https://www.vogue.co.jp/article/hollywood-aesthetic-trends-2026",
+            "detail": ""
+          },
+          {
+            "title": "赤リンゴ、青リンゴ、黄リンゴ…",
+            "link": "https://weathernews.jp/news/202612/230211/",
+            "detail": "果皮の色の違いが生じる理由や、色によって栄養成分にも違いがあるのか専門家に伺いました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-28",
     "heading": "12月28日（月曜日）",
     "sections": [
@@ -6461,117 +6572,6 @@
             "title": "「仕事の失敗」が頭から離れない人が見直したい…",
             "link": "https://diamond.jp/articles/-/401095",
             "detail": "睡眠は単に体の疲れを取るだけでなく、脳や心の健康を保つうえでも重要な役割を果たしている。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-28",
-    "heading": "10月28日（水曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は晴れ",
-            "detail": "最高19℃／最低12℃、降水確率27%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は雨",
-            "detail": "最高18℃／最低11℃、降水確率32%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/31（土））は晴れ",
-            "detail": "最高21℃／最低11℃、降水確率37%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "知事、任期満了まで半年も去就明言せず…",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4xay02d0w4VThRU2wwZFdKRDdKcUpKbkR0dnpEQ3Y1Qll5NHQyUHZDUmdUM3hQbDZUdlE1NG9nbmtRX3hrclhyN2pKZWoyLXpkS0RNV21kY0F3ck95ZlI2cUphaElscE9lSXM5Ug?oc=5",
-            "detail": ""
-          },
-          {
-            "title": "黒岩知事、４期目の任期満了まで半年も去就明言…",
-            "link": "https://www.47news.jp/15142744.html",
-            "detail": "来年春の知事選への去就についていまだ明らかにせず、任期末まで全力疾走する姿勢を示している。"
-          },
-          {
-            "title": "県警の失効免許証流用…",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hNXcwSU5SUVc5YkRVeUZhalJLSlAyRENwWlVOWDRaYkowaEFwTklwQ3JYYzg0bUFSSXNiWGg2WGxxNkpTLWdtLVo4N2w0Z1pxa1RyclpTcXJnV01pYVpGVnE3UVlzdW9yNGZqdg?oc=5",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "安保3文書で「拒否力」防衛の柱に",
-            "link": "https://news.yahoo.co.jp/pickup/6600361?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "自民 衆院比例で「統一名簿」提案",
-            "link": "https://news.yahoo.co.jp/pickup/6600379?source=rss",
-            "detail": "自民はこの案をもとに、28日に意見集約を。"
-          },
-          {
-            "title": "農相の関連団体 計85万円の不記載",
-            "link": "https://news.yahoo.co.jp/pickup/6600346?source=rss",
-            "detail": "政治資金規正法違反の虚偽記載に当たる疑いがある。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "ボルソナロ氏亡命か 米認める方針",
-            "link": "https://news.yahoo.co.jp/pickup/6600370?source=rss",
-            "detail": "複数のブラジルメディアが伝えた。"
-          },
-          {
-            "title": "習近平氏 福田康夫氏の遺族に弔電",
-            "link": "https://news.yahoo.co.jp/pickup/6600336?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "米大統領「AI」名称禁止する方針",
-            "link": "https://news.yahoo.co.jp/pickup/6600376?source=rss",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "スマートフォンの利用状況から睡眠の質を推定可…",
-            "link": "https://www.docomo.ne.jp/info/news_release/2026/10/27_03.html",
-            "detail": "基盤」の新たな機能として2026年10月1日（木曜）から提供を開始しました。"
-          },
-          {
-            "title": "韓国化粧品のアモーレパシフィック株が回復基調…",
-            "link": "https://www.nikkei.com/prime/veritas/article/DGXZQOGM2265Z0S6A021C2000000",
-            "detail": "政府が基幹産業として化粧品の輸出支援に乗り出すなか、米国や欧州で売り上げが伸びていることが買い材料となっている。"
-          },
-          {
-            "title": "公民館貫井南分館主催…",
-            "link": "https://www.city.koganei.lg.jp/kosodatekyoiku/shisetsu/kominkan/kouzaannai/kouminkannukuiminami/20261216suimin.html",
-            "detail": ""
           }
         ]
       }
