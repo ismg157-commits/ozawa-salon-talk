@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-30",
+    "heading": "12月30日（水曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は晴れ時々くもり",
+            "detail": "最高9℃／最低4℃、降水確率0%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高10℃／最低3℃、降水確率88%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（1/2（土））は晴れ時々くもり",
+            "detail": "最高8℃／最低-1℃、降水確率0%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "挑む勢 東海大・可児悠貴…",
+            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1yczgwbkR5SDdJRWliV0N5eGxWVHBUZU10ZmR6Qmo4VjJEemtFWG13OHZkRjhYSlhrOTF5SUJTUEYxVDNPRF9keGw2MU1MX2o1OGs2dWxKOThxTkpTanVlYVpOa0VKbnc?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "大学の区間エントリー…",
+            "link": "https://news.yahoo.co.jp/articles/6092860b83a426e1259765e0f2759df739458dfd",
+            "detail": "◇第103回東京箱根間往復大学駅伝競走(2027年1月2日往路、3日復路)第103回箱根駅伝に出場する全21チームの区間エントリーが…"
+          },
+          {
+            "title": "大学 注目ランナーを中野謙吾アナが全力紹介！",
+            "link": "https://news.ntv.co.jp/category/sports/f837678fd8404b8992021129e2935f5c",
+            "detail": "1月2日、3日に行われる第103回箱根駅伝。"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "路面凍結 帰省ラッシュに影響大",
+            "link": "https://news.yahoo.co.jp/pickup/6608116?source=rss",
+            "detail": "今日30日(水)は、北海道から北陸、関東甲信や東海の山沿いでは、積雪や路面の凍結により、道路への気象影響リスクが高くなりそうです。"
+          },
+          {
+            "title": "キューバ 緊張緩和重要と茂木外相",
+            "link": "https://news.yahoo.co.jp/pickup/6608065?source=rss",
+            "detail": "事攻撃について、外務省は29日午後、茂木大臣の談話を発表しました。"
+          },
+          {
+            "title": "外務省 キューバ危険情報引き上げ",
+            "link": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
+            "detail": "「今後の情勢の見通しは不透明」として、同国滞在中の邦人に不要不急の外出を避けることや。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "米国民58%キューバ攻撃反対 米紙",
+            "link": "https://news.yahoo.co.jp/pickup/6608134?source=rss",
+            "detail": "トランプ政権によるキューバ攻撃について、アメリカ人の6割近くが反対していることが最新の世論調査で分かりました。"
+          },
+          {
+            "title": "中国海警船 一部を南シナ海に融通",
+            "link": "https://news.yahoo.co.jp/pickup/6608130?source=rss",
+            "detail": "読売新聞による船舶情報や衛星写真の分析と日本政府関係者へ。"
+          },
+          {
+            "title": "安保理で米孤立 キューバ攻撃巡り",
+            "link": "https://news.yahoo.co.jp/pickup/6608112?source=rss",
+            "detail": "５カ国の安保理常任理事国のうち、中ロ。"
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "新春を祝う特別ボトル登場「クラランス」大人気…",
+            "link": "https://precious.jp/articles/-/64791",
+            "detail": "2027年1月1日（金）から数量限定で発売されます。"
+          },
+          {
+            "title": "高級クリーム11選！…",
+            "link": "https://www.biteki.com/3100356/",
+            "detail": "べスコスランキング受賞の口コミ人気から、美容プロたちが愛用するクリーム、さらにエイジングケア、シワ・たるみケア…"
+          },
+          {
+            "title": "赤リンゴ、青リンゴ、黄リンゴ…",
+            "link": "https://weathernews.jp/news/202612/230211/",
+            "detail": "果皮の色の違いが生じる理由や、色によって栄養成分にも違いがあるのか専門家に伺いました。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-29",
     "heading": "12月29日（火曜日）",
     "sections": [
@@ -6461,117 +6572,6 @@
             "title": "りくりゅうペア、金メダル獲得直前の「睡眠」は…",
             "link": "https://www.asahi.com/and/w/article/17007826",
             "detail": "んの「りくりゅう」ペアが29日、都内で開かれた寝具大手エアウィーヴ（東京都千代。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-29",
-    "heading": "10月29日（木曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は晴れ時々くもり",
-            "detail": "最高18℃／最低11℃、降水確率12%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は霧雨",
-            "detail": "最高22℃／最低14℃、降水確率29%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（10/31（土））は晴れ",
-            "detail": "最高22℃／最低14℃、降水確率27%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "職員が障害者頭にバケツかぶせる…",
-            "link": "https://www.hokkaido-np.co.jp/article/1398231/",
-            "detail": "職員は、男性が大きな声を出していたため「自分の声...。"
-          },
-          {
-            "title": "「法抵触の可能性高い」免許不正流用…",
-            "link": "https://news.infoseek.co.jp/article/mainichi_20261028k0000m040249000c/",
-            "detail": "神奈川県警の警察署で、失効した運転免許証が公安捜査を担当する警備部門に不正流用されていた問題を巡り、県警の今村剛本。"
-          },
-          {
-            "title": "県警の不正取締り…",
-            "link": "https://news.yahoo.co.jp/articles/ae721de965e825c7c36ae02a552ee2ed7b4e3c2f?source=rss",
-            "detail": "起訴状などによりますと神奈川県警の元。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "教員「特別免許」の基準明確化へ",
-            "link": "https://news.yahoo.co.jp/pickup/6600506?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "多くで今季一冷え込み 東京10℃台",
-            "link": "https://news.yahoo.co.jp/pickup/6600505?source=rss",
-            "detail": "きょう(木)は日差しの届くところが多いですが、天気は下り坂でしょう。"
-          },
-          {
-            "title": "日独首脳会談 経済安保で共同宣言",
-            "link": "https://news.yahoo.co.jp/pickup/6600479?source=rss",
-            "detail": "高市早苗首相は28日、ドイツのメルツ首相と首相官邸で会談した。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "プーチン氏 マスク氏は本物の天才",
-            "link": "https://news.yahoo.co.jp/pickup/6600507?source=rss",
-            "detail": "（ブルームバーグ）:ロシアのプーチン大統領は、米ロ間の政治的緊張が続くなかでも、低軌道衛星ネットワークを巡り…"
-          },
-          {
-            "title": "スペイン 衝突列車に誤った指示か",
-            "link": "https://news.yahoo.co.jp/pickup/6600500?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "ボルソナロ氏の入国 米が許可",
-            "link": "https://news.yahoo.co.jp/pickup/6600410?source=rss",
-            "detail": "大統領顧問がCNNに明らかにした。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "5時間睡眠で快調な人も…",
-            "link": "https://natgeo.nikkeibp.co.jp/atcl/news/26/102800591/",
-            "detail": "目覚ましもカフェインも使わず、4～6時間の睡眠で自然に目覚め、快調に過ごせる「ショートスリーパー」。"
-          },
-          {
-            "title": "スマートフォンの利用状況から睡眠の質を推定可…",
-            "link": "https://www.docomo.ne.jp/info/news_release/2026/10/27_03.html",
-            "detail": "基盤」の新たな機能として2026年10月1日（木曜）から提供を開始しました。"
-          },
-          {
-            "title": "「仕事の失敗」が頭から離れない人が見直したい…",
-            "link": "https://diamond.jp/articles/-/401095",
-            "detail": "睡眠は単に体の疲れを取るだけでなく、脳や心の健康を保つうえでも重要な役割を果たしている。"
           }
         ]
       }
