@@ -1,5 +1,116 @@
 [
   {
+    "id": "2026-12-31",
+    "heading": "12月31日（木曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は雨",
+            "detail": "最高9℃／最低3℃、降水確率78%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は雨",
+            "detail": "最高13℃／最低4℃、降水確率41%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（1/2（土））は快晴",
+            "detail": "最高8℃／最低3℃、降水確率0%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "大学応援パッケージのハーバー ありあけ",
+            "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5Qa29RUU9SMEZOWHZPVXNoWnJmNDFSZktxX2ZLOUpEZ21zR2dNNzRwci1nb2ZrU1l0ZEhtUjAxY28xVE53dS1QTTRHamNwZ2ZHeXoxd2l2OW04SHEyZHBWUjlKSXR5ZXNK?oc=5",
+            "detail": ""
+          },
+          {
+            "title": "青学大・原監督の動向注目 来年知事選",
+            "link": "https://www.sponichi.co.jp/society/news/2026/12/30/kiji/20261230s00042000056000c.html",
+            "detail": "本紙取材では、来年1月2、3日の箱根駅伝で退任する青学大陸上部長距離ブロックの原晋…"
+          },
+          {
+            "title": "大学の区間エントリー…",
+            "link": "https://news.yahoo.co.jp/articles/6092860b83a426e1259765e0f2759df739458dfd",
+            "detail": "◇第103回東京箱根間往復大学駅伝競走(2027年1月2日往路、3日復路)第103回箱根駅伝に出場する全21チームの区間エントリーが…"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "原発30km圏の全半壊1.4万件 能登",
+            "link": "https://news.yahoo.co.jp/pickup/6608148?source=rss",
+            "detail": "30キロ圏内に絞った被害件数の判明は初め。"
+          },
+          {
+            "title": "同性婚訴訟原告ら8年にわたる思い",
+            "link": "https://news.yahoo.co.jp/pickup/6608239?source=rss",
+            "detail": "同性婚を認めない民法などの規定は憲法に違反するとして、全国の同性カップルらが国を訴えている裁判で、最高裁の統一判断が来年にも示される見通しです。"
+          },
+          {
+            "title": "外務省 キューバ危険情報引き上げ",
+            "link": "https://news.yahoo.co.jp/pickup/6608099?source=rss",
+            "detail": "「今後の情勢の見通しは不透明」として、同国滞在中の邦人に不要不急の外出を避けることや。"
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "キューバ攻撃制限 米下院採決調整",
+            "link": "https://news.yahoo.co.jp/pickup/6608215?source=rss",
+            "detail": "筆頭委員（野党民主党）は29日、トランプ大統領によるキューバ攻撃を制限する決議。"
+          },
+          {
+            "title": "米がキューバに追加攻撃警告 報道",
+            "link": "https://news.yahoo.co.jp/pickup/6608180?source=rss",
+            "detail": "ニューヨーク・タイムズは29日、ルビオ米国務長官がキューバ攻撃後の28日夜に同。"
+          },
+          {
+            "title": "キューバ攻撃 バンス副大統領沈黙",
+            "link": "https://news.yahoo.co.jp/pickup/6608270?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "シスレーの名品美容乳液とリップバームが…",
+            "link": "https://www.vogue.co.jp/article/2026-12-31-sisley-news",
+            "detail": "19世紀ヨーロッパで愛された「千花文 花瓶」を着想源にデザインされた、コレクター心くすぐる仕上がりに魅了。"
+          },
+          {
+            "title": "うさよし＆丸の内OLの憂鬱が語る…",
+            "link": "https://i-voce.jp/feed/5330839/",
+            "detail": "美容界屈指の情報収集能力と知識を持つ二人が、2026年の美容トレンドについて語りつくします！"
+          },
+          {
+            "title": "睡眠6時間未満が重度の歯周炎の発症（自己申告…",
+            "link": "https://prtimes.com/main/html/rd/p/000004516.000072793.html",
+            "detail": ""
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2026-12-30",
     "heading": "12月30日（水曜日）",
     "sections": [
@@ -6461,117 +6572,6 @@
             "title": "スマートフォンの利用状況から睡眠の質を推定可…",
             "link": "https://www.docomo.ne.jp/info/news_release/2026/10/27_03.html",
             "detail": "基盤」の新たな機能として2026年10月1日（木曜）から提供を開始しました。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-10-30",
-    "heading": "10月30日（金曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日は霧雨",
-            "detail": "最高22℃／最低12℃、降水確率28%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日はくもり",
-            "detail": "最高22℃／最低14℃、降水確率49%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（11/1（日））はくもり",
-            "detail": "最高19℃／最低13℃、降水確率2%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "公立高、全日制3万8,558人募集…前年度比…",
-            "link": "https://resemom.jp/article/2026/10/28/88075.html",
-            "detail": "神奈川県教育委員会は2026年10月27日、2027年度（令和9年度）神奈川県公立高等学校生徒募集定員について公表した。"
-          },
-          {
-            "title": "２７年度公立高入試、全日制４万人を割り込む…",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1HdVlrb2hHaFdxYVVRS3hsWDNPclMzME9oZ1BiSVZWOEdidWJhVHhTZHMzamhYbFNLWGVrYk1fNzdNaUFaSWp1Rk1tSGNyeklvLXRLQTBJa2VmWl80Qmp4YVlQMl9MUWFmNEZNbg?oc=5",
-            "detail": ""
-          },
-          {
-            "title": "鎌倉市がライドシェア実証実験中止へ…",
-            "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1KYnRNZy1QZ0lUbk9fRk0ySEJqbE5pRG0ySzllLXUtejdMb3NXYVhaSUQwbE1ZcDZoOVNlY0dKYUhhSllieXVOM0xOcXhiWHE2d085U1drMFp4dEdCOVQyZGVucUxyN2lCRFFUbA?oc=5",
-            "detail": ""
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "ガソリン補助金 12月から段階縮小",
-            "link": "https://news.yahoo.co.jp/pickup/6600631?source=rss",
-            "detail": "高市早苗首相は29日、ガソリンなど燃料油価格の急騰を抑える補助金につ。"
-          },
-          {
-            "title": "電気ガス代補助 12月",
-            "link": "https://news.yahoo.co.jp/pickup/6600608?source=rss",
-            "detail": "標準的な家庭で計７０００円程度の負担減が見込めるとした。"
-          },
-          {
-            "title": "衆院比例議席減 自維国が正式合意",
-            "link": "https://news.yahoo.co.jp/pickup/6600526?source=rss",
-            "detail": "自民、日本維新の会、国民民主の３党は２９日午前、衆院議員定数（４６５）を比例選のみで３１議席削減することで正式に合意した。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "NVIDIAトップに中国工作員接近か",
-            "link": "https://news.yahoo.co.jp/pickup/6600632?source=rss",
-            "detail": "米紙ニューヨーク・タイムズ（NYT）は29日、中国情報機関の工作員が半導体大手エヌビディアのジェンスン・フアン最高経営責任者（CEO）と親…"
-          },
-          {
-            "title": "スペインの列車事故 死者69人に",
-            "link": "https://news.yahoo.co.jp/pickup/6600595?source=rss",
-            "detail": "【パリ時事】スペイン中部トレド県で28日に高速列車同士が衝突した事故で、同国メディアは29日、死者が69人になったと伝えた。"
-          },
-          {
-            "title": "習近平総書記 4期目入りが濃厚",
-            "link": "https://news.yahoo.co.jp/pickup/6600628?source=rss",
-            "detail": "【北京＝東慶一郎】北京で開催されていた中国共産党の重要会議・第２０期中央委員会第５回総会（５中総会）が２９日、閉幕した。"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "スマートフォンの利用状況から睡眠の質を推定可…",
-            "link": "https://www.docomo.ne.jp/info/news_release/2026/10/27_03.html",
-            "detail": "基盤」の新たな機能として2026年10月1日（木曜）から提供を開始しました。"
-          },
-          {
-            "title": "健康プロデュース学部健康栄養学科の学生が浜松…",
-            "link": "https://digitalpr.jp/r/147211",
-            "detail": ""
-          },
-          {
-            "title": "りくりゅうペア、金メダル獲得直前の「睡眠」は…",
-            "link": "https://www.asahi.com/and/w/article/17007826",
-            "detail": "んの「りくりゅう」ペアが29日、都内で開かれた寝具大手エアウィーヴ（東京都千代。"
           }
         ]
       }
