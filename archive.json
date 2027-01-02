@@ -1,5 +1,116 @@
 [
   {
+    "id": "2027-01-02",
+    "heading": "1月2日（土曜日）",
+    "sections": [
+      {
+        "label": "天気",
+        "tone": "weather",
+        "items": [
+          {
+            "title": "今日は快晴",
+            "detail": "最高10℃／最低2℃、降水確率0%。神奈川（横浜）の目安です。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "明日は快晴",
+            "detail": "最高8℃／最低3℃、降水確率0%。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          },
+          {
+            "title": "週末（1/4（月））は快晴",
+            "detail": "最高8℃／最低1℃、降水確率0%。お出かけの話のきっかけに。",
+            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
+          }
+        ]
+      },
+      {
+        "label": "神奈川",
+        "tone": "kanagawa",
+        "items": [
+          {
+            "title": "子どもを進学させたい「の私立大学」ランキング…",
+            "link": "https://news.yahoo.co.jp/articles/b4fbfbae4926905d9c2247d610f51fbb10a891da",
+            "detail": "県内には教育内容やキャンパスの環境、卒業後の進路などを魅力とする私立大学が数多く設置されています。"
+          },
+          {
+            "title": "横須賀市、三浦市に発表 10:22時点",
+            "link": "https://newsdig.tbs.co.jp/articles/-/3192565",
+            "detail": "東部では、高波に警戒してください。"
+          },
+          {
+            "title": "日大藤沢、１－６で秋田・明桜に大敗…中村主将…",
+            "link": "https://www.yomiuri.co.jp/sports/soccer/general/20270101-GYT1T00105/",
+            "detail": "【読売新聞】 第１０５回全国高校サッカー選手権大会（読売新聞社など後援）は３１日、川崎市のＵｖａｎｃｅとどろきスタジアムで２回戦が行われ…"
+          }
+        ]
+      },
+      {
+        "label": "全般・国内",
+        "tone": "domestic",
+        "items": [
+          {
+            "title": "3日にかけ日本海側中心に大雪警戒",
+            "link": "https://news.yahoo.co.jp/pickup/6608509?source=rss",
+            "detail": "北海道では数年に一度の猛ふぶきとなる。"
+          },
+          {
+            "title": "公立高の教員 5年で6000人増員へ",
+            "link": "https://news.yahoo.co.jp/pickup/6608486?source=rss",
+            "detail": "多様な専門性を持つ教員を増やし、将来の不足が予測される理系や地場産業を。"
+          },
+          {
+            "title": "天皇陛下 希望を持って歩める年に",
+            "link": "https://news.yahoo.co.jp/pickup/6608397?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "全般・海外",
+        "tone": "world",
+        "items": [
+          {
+            "title": "米イスラエル イラン再攻撃を開始",
+            "link": "https://news.yahoo.co.jp/pickup/6608513?source=rss",
+            "detail": ""
+          },
+          {
+            "title": "米大統領 イランに大規模攻撃表明",
+            "link": "https://news.yahoo.co.jp/pickup/6608515?source=rss",
+            "detail": "アメリカのトランプ大統領はイランに対する大規模な攻撃を行ったと表明しました。"
+          },
+          {
+            "title": "イラン 米イスラエルに報復を表明",
+            "link": "https://news.yahoo.co.jp/pickup/6608522?source=rss",
+            "detail": ""
+          }
+        ]
+      },
+      {
+        "label": "健康と美容",
+        "tone": "health",
+        "items": [
+          {
+            "title": "眠りのプロに聞く、これからの人生と睡眠",
+            "link": "https://www.fujingaho.jp/lifestyle/beauty-health/a74766544/sleep-nishinoseiji-270101/",
+            "detail": "日本女性の睡眠時間は世界で最も短いとされています。"
+          },
+          {
+            "title": "眠りの質、追い求める現代社会…",
+            "link": "https://www.asahi.com/articles/ASVDS1T67VDSUCVL01WM.html",
+            "detail": "正しく、よりよく眠らなければならない。"
+          },
+          {
+            "title": "2027年1月 VOL.5…",
+            "link": "https://store.tsite.jp/ropponmatsu/blog/shop/58955-1534301228.html",
+            "detail": "皆様におすすめの1冊をお届けします。"
+          }
+        ]
+      }
+    ]
+  },
+  {
     "id": "2027-01-01",
     "heading": "1月1日（金曜日）",
     "sections": [
@@ -6461,117 +6572,6 @@
             "title": "だから手塚治虫は60歳で早逝､水木しげるは9…",
             "link": "https://president.jp/articles/-/120822?page=1",
             "detail": "健康に生きるうえで、睡眠は欠かすことはできない。"
-          }
-        ]
-      }
-    ]
-  },
-  {
-    "id": "2026-11-01",
-    "heading": "11月1日（日曜日）",
-    "sections": [
-      {
-        "label": "天気",
-        "tone": "weather",
-        "items": [
-          {
-            "title": "今日はくもり",
-            "detail": "最高19℃／最低14℃、降水確率0%。神奈川（横浜）の目安です。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "明日は雨",
-            "detail": "最高22℃／最低14℃、降水確率95%。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          },
-          {
-            "title": "週末（11/7（土））はくもり",
-            "detail": "最高19℃／最低10℃、降水確率8%。お出かけの話のきっかけに。",
-            "link": "https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=140000"
-          }
-        ]
-      },
-      {
-        "label": "神奈川",
-        "tone": "kanagawa",
-        "items": [
-          {
-            "title": "男子は成瀬が２連覇、女子は塚越が初優勝…",
-            "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44U2tyZkhreFVwNWh3a2xiYktCRkdmQ2VMXzlkempuLXFuYmZJZ09hd05Mck1zemU0eUNqTEx2a3BHOTJET21jMjBXZy13cWRwZGE3U3VSLW5TcnM4V0R5NzJDTEFsNDA?oc=5",
-            "detail": ""
-          },
-          {
-            "title": "循環器呼吸器病センターでの医療提供を終了する…",
-            "link": "https://news.yahoo.co.jp/articles/53d59efe52d1d6fc3c58515d02a3426754052da5",
-            "detail": "9月に行われた神奈川県議会の厚生常任委員会で、「県立5病院の機能等。"
-          },
-          {
-            "title": "秦野市のクマ 再び捕獲し「安楽殺」",
-            "link": "https://news.yahoo.co.jp/articles/4ce0f08f74db321388900d83ce9ddc9ed8e1ce14",
-            "detail": "【映像】センサーカメラで撮影された。"
-          }
-        ]
-      },
-      {
-        "label": "全般・国内",
-        "tone": "domestic",
-        "items": [
-          {
-            "title": "政府「副首都」推進本部を設置",
-            "link": "https://news.yahoo.co.jp/pickup/6600780?source=rss",
-            "detail": ""
-          },
-          {
-            "title": "参政・神谷氏 独AfD幹部と共鳴",
-            "link": "https://news.yahoo.co.jp/pickup/6600861?source=rss",
-            "detail": "別れ際に「いじめられている党同士、頑張ろうね」と言葉を。"
-          },
-          {
-            "title": "台風31号 11/4～小笠原諸島接近か",
-            "link": "https://news.yahoo.co.jp/pickup/6600811?source=rss",
-            "detail": "勢力や強い勢力で、11月4日(水)から5日(木)ごろにかけて父島など小笠原諸。"
-          }
-        ]
-      },
-      {
-        "label": "全般・海外",
-        "tone": "world",
-        "items": [
-          {
-            "title": "日米豪印外相会談 AIなど協力確認",
-            "link": "https://news.yahoo.co.jp/pickup/6600886?source=rss",
-            "detail": "日本とアメリカ、オーストラリア、インドによる「クアッド」の外相会談がアメリカで行われ…"
-          },
-          {
-            "title": "米国版凱旋門 建設中止求め提訴",
-            "link": "https://news.yahoo.co.jp/pickup/6600891?source=rss",
-            "detail": "凱旋門の高さが法令で定められた建。"
-          },
-          {
-            "title": "スペイン運輸相 追突列車は青信号",
-            "link": "https://news.yahoo.co.jp/pickup/6600855?source=rss",
-            "detail": "【トレド共同】スペイン中部トレド県ウルダで起きた高速列車追突事故で、プエンテ運輸相は30日の記者会見で…"
-          }
-        ]
-      },
-      {
-        "label": "健康と美容",
-        "tone": "health",
-        "items": [
-          {
-            "title": "（読者と記者のｂｅ会議）普段の睡眠に満足して…",
-            "link": "https://www.asahi.com/articles/DA3S16579037.html",
-            "detail": "朝までぐっすり眠り、すっきり目覚めて一日がスタート……とは、なかなかいかないもののようです。"
-          },
-          {
-            "title": "なぜ灘・筑駒の生徒は「よく寝ている」のか？…",
-            "link": "https://diamond.jp/articles/-/401821",
-            "detail": "ノーベル賞の登竜門・ラスカー賞受賞で話題！"
-          },
-          {
-            "title": "スマートフォンの利用状況から睡眠の質を推定可…",
-            "link": "https://www.docomo.ne.jp/info/news_release/2026/10/27_03.html",
-            "detail": "基盤」の新たな機能として2026年10月1日（木曜）から提供を開始しました。"
           }
         ]
       }
